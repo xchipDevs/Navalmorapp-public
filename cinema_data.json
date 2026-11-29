@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T23:34:59.027625Z",
-  "expires_at": "2026-11-29T23:34:59.027625Z",
+  "generated_at": "2026-11-29T05:59:47.366180Z",
+  "expires_at": "2026-11-30T05:59:47.366180Z",
   "version": "1.0",
   "movies": [
     {
@@ -61,7 +61,7 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.7,
+      "rating": 7.719,
       "releaseDate": "2026-11-18",
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
