@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T22:31:01.913034Z",
-  "expires_at": "2026-11-30T22:31:01.913034Z",
+  "generated_at": "2026-11-30T06:40:01.034605Z",
+  "expires_at": "2026-12-01T06:40:01.034605Z",
   "version": "1.0",
   "movies": [
     {
@@ -29,7 +29,7 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "rating": 6.408,
+      "rating": 6.469,
       "releaseDate": "2026-11-25",
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
@@ -51,7 +51,7 @@
     {
       "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
       "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "rating": 7.7,
       "releaseDate": "2026-11-18",
