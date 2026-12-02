@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from io import BytesIO
@@ -97,36 +98,113 @@ def resolve_json_path() -> str:
     return ROOT_JSON_PATH
 
 
-def scrape_image_url(session: requests.Session) -> Optional[str]:
-    """Busca la URL de la imagen de farmacias en la web."""
-    print("🔍 Scraping web en busca de la imagen...")
+MESES = {
+    "enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6,
+    "julio": 7, "agosto": 8, "septiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12,
+}
+
+
+def _extract_end_date_from_candidate(alt: str, src: str) -> Optional[datetime]:
+    """Intenta deducir la fecha fin del calendario desde el texto alt o el nombre/ruta de la imagen."""
+    # 1. Buscar "al DD de MES [de YYYY]" en el alt (ej. "del 25 de noviembre de 2026 al 6 de enero de 2027")
+    alt_lower = (alt or "").lower()
+    m_end = re.search(r"\bal\s+(\d{1,2})\s+de\s+([a-záéíóúñ]+)(?:\s+de\s+(\d{4}))?", alt_lower)
+    if m_end:
+        day = int(m_end.group(1))
+        month = MESES.get(m_end.group(2))
+        if month:
+            if m_end.group(3):
+                year = int(m_end.group(3))
+            else:
+                # Buscar cualquier año en el alt o usar año actual
+                years = re.findall(r"\b(20\d{2})\b", alt_lower)
+                year = int(years[-1]) if years else datetime.now().year
+            try:
+                return datetime(year, month, day)
+            except ValueError:
+                pass
+
+    # 2. Buscar patrón YYMMDD-YYMMDD en el nombre de archivo (ej. 261125-270106)
+    m_file = re.search(r"(\d{6})-(\d{6})", src or "")
+    if m_file:
+        try:
+            return datetime.strptime(m_file.group(2), "%y%m%d")
+        except ValueError:
+            pass
+
+    # 3. Fallback a la carpeta de subida de WordPress /uploads/YYYY/MM/
+    m_wp = re.search(r"/uploads/(20\d{2})/(\d{2})/", src or "")
+    if m_wp:
+        try:
+            return datetime(int(m_wp.group(1)), int(m_wp.group(2)), 28)
+        except ValueError:
+            pass
+
+    return None
+
+
+def scrape_image_urls(session: requests.Session) -> list[str]:
+    """Busca las imágenes vigentes/más recientes del calendario de farmacias en la web."""
+    print("🔍 Scraping web en busca de las imágenes del calendario...")
     try:
         response = session.get(URL_FARMACIAS, timeout=15)
         response.raise_for_status()
         soup = BeautifulSoup(response.text, "html.parser")
 
-        # Estrategia 1: Buscar imagen con alt text relevante
-        for img in soup.find_all("img"):
-            alt = (img.get("alt") or "").lower()
-            src = img.get("data-src") or img.get("src")
-            if src and not src.startswith("data:") and ("farmacias" in alt or "guardia" in alt) and "navalmoral" in alt:
-                print(f"✅ Imagen encontrada: {src}")
-                return src
+        content_div = soup.find("div", class_="entry-content") or soup
+        candidates: list[tuple[Optional[datetime], int, str, str]] = []
+        seen_urls: set[str] = set()
 
-        # Estrategia 2: Buscar primera imagen válida en el contenido principal
-        content_div = soup.find("div", class_="entry-content")
-        if content_div:
-            for img in content_div.find_all("img"):
-                src = img.get("data-src") or img.get("src")
-                if src and not src.startswith("data:"):
-                    print(f"✅ Imagen encontrada (por estructura): {src}")
-                    return src
+        # Estrategia 1: Todas las imágenes relevantes por alt
+        for idx, img in enumerate(content_div.find_all("img")):
+            alt = (img.get("alt") or "").strip()
+            alt_lower = alt.lower()
+            src = (img.get("data-src") or img.get("src") or "").strip()
+            if not src or src.startswith("data:") or src in seen_urls:
+                continue
+            if ("farmacias" in alt_lower or "guardia" in alt_lower) and "navalmoral" in alt_lower:
+                seen_urls.add(src)
+                end_dt = _extract_end_date_from_candidate(alt, src)
+                candidates.append((end_dt, idx, src, alt))
 
-        print("❌ No se encontró ninguna imagen candidata.")
-        return None
+        # Estrategia 2: Si no hubo coincidencias por alt, coger las imágenes del contenido principal
+        if not candidates:
+            for idx, img in enumerate(content_div.find_all("img")):
+                src = (img.get("data-src") or img.get("src") or "").strip()
+                if not src or src.startswith("data:") or src in seen_urls:
+                    continue
+                seen_urls.add(src)
+                alt = (img.get("alt") or "").strip()
+                end_dt = _extract_end_date_from_candidate(alt, src)
+                candidates.append((end_dt, idx, src, alt))
+
+        if not candidates:
+            print("❌ No se encontró ninguna imagen candidata.")
+            return []
+
+        today = datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
+        # Preferir todas las imágenes cuya fecha fin sea hoy o futura (cubre periodos en transición)
+        active = [c for c in candidates if c[0] is not None and c[0] >= today]
+        if active:
+            active.sort(key=lambda c: (c[0], c[1]))
+            selected = active
+        else:
+            # Si ninguna tiene fecha futura parseable, elegir la de fecha más reciente (o la última en la página)
+            candidates.sort(key=lambda c: (c[0] or datetime.min, c[1]))
+            selected = [candidates[-1]]
+
+        urls = []
+        for end_dt, _idx, src, alt in selected:
+            end_label = end_dt.strftime("%Y-%m-%d") if end_dt else "fecha desconocida"
+            print(f"✅ Imagen seleccionada (fin {end_label}): {src}")
+            if alt:
+                print(f"   alt: {alt}")
+            urls.append(src)
+
+        return urls
     except Exception as e:
         print(f"⚠️ Error scraping web: {e}")
-        return None
+        return []
 
 
 def download_image_bytes(session: requests.Session, url: str) -> Optional[bytes]:
@@ -143,9 +221,9 @@ def download_image_bytes(session: requests.Session, url: str) -> Optional[bytes]
         return None
 
 
-def extract_schedules_with_gemini(image_bytes: bytes, current_json: dict) -> Optional[PharmaciesScheduleResponse]:
-    """Usa Gemini con Structured Outputs para extraer solo schedule y notes."""
-    print("🤖 Procesando imagen con Gemini (Structured Outputs)...")
+def extract_schedules_with_gemini(images_bytes: list[bytes], current_json: dict) -> Optional[PharmaciesScheduleResponse]:
+    """Usa Gemini con Structured Outputs para extraer solo schedule y notes de una o más imágenes vigentes."""
+    print(f"🤖 Procesando {len(images_bytes)} imagen(es) con Gemini (Structured Outputs)...")
 
     if not GEMINI_API_KEY:
         print("❌ Error: GEMINI_API_KEY no configurada.")
@@ -155,7 +233,7 @@ def extract_schedules_with_gemini(image_bytes: bytes, current_json: dict) -> Opt
     from google.genai import types
 
     client = genai.Client(api_key=GEMINI_API_KEY)
-    image = Image.open(BytesIO(image_bytes))
+    images = [Image.open(BytesIO(b)) for b in images_bytes]
     current_year = datetime.now().year
     today_iso = datetime.now().strftime("%Y-%m-%d")
 
@@ -165,15 +243,15 @@ def extract_schedules_with_gemini(image_bytes: bytes, current_json: dict) -> Opt
         for p in current_json.get("pharmacies", [])
     ]
 
-    prompt = f"""Eres un asistente encargado de extraer los turnos de farmacias de guardia de Navalmoral de la Mata a partir de la imagen adjunta.
+    prompt = f"""Eres un asistente encargado de extraer los turnos de farmacias de guardia de Navalmoral de la Mata a partir de las imágenes adjuntas.
 Fecha actual de referencia: {today_iso} (año actual: {current_year}).
 
 Catálogo oficial de farmacias (DEBE usarse el campo `id` exacto):
 {json.dumps(pharmacy_catalog, indent=2, ensure_ascii=False)}
 
 REGLAS ESTRICTAS:
-1. Analiza la imagen con el calendario de farmacias de guardia.
-2. Para cada farmacia del catálogo, extrae todas las fechas de guardia que aparezcan en la imagen.
+1. Analiza todas las imágenes proporcionadas con el calendario de farmacias de guardia.
+2. Para cada farmacia del catálogo, extrae todas las fechas de guardia que aparezcan en las imágenes (sin duplicados).
 3. Si alguna farmacia tiene observaciones/notas en la imagen (cambios de horario, turnos compartidos, etc.), inclúyelas en `notes`. Si no, deja `notes` en null.
 4. REGLA DE FECHAS:
    - El cambio de turno se produce los MIÉRCOLES a las 9:30.
@@ -194,7 +272,7 @@ REGLAS ESTRICTAS:
             print(f"  🔄 Intentando con modelo: {model_name}...")
             response = client.models.generate_content(
                 model=model_name,
-                contents=[prompt, image],
+                contents=[prompt, *images],
                 config=config,
             )
             if response.parsed is not None:
@@ -314,30 +392,38 @@ def main() -> None:
 
     session = build_http_session()
 
-    # 1. Buscar imagen en la web
-    img_url = scrape_image_url(session)
-    if not img_url:
+    # 1. Buscar imagen(es) vigentes en la web
+    img_urls = scrape_image_urls(session)
+    if not img_urls:
         print("ℹ️ No se encontró imagen nueva; se mantiene pharmacies.json actual.")
         return
 
-    # 2. Descargar y calcular hash SHA-256
-    image_bytes = download_image_bytes(session, img_url)
-    if not image_bytes:
+    # 2. Descargar y calcular hash SHA-256 combinado
+    images_bytes = []
+    for url in img_urls:
+        b = download_image_bytes(session, url)
+        if b:
+            images_bytes.append(b)
+    if not images_bytes:
         return
 
-    image_hash = hashlib.sha256(image_bytes).hexdigest()
+    hasher = hashlib.sha256()
+    for b in images_bytes:
+        hasher.update(b)
+    image_hash = hasher.hexdigest()
+
     if not args.force and current_data.get("source_image_hash") == image_hash:
         print("✅ La imagen del calendario no ha cambiado. Omitiendo llamada a Gemini (0 tokens).")
         return
 
     # 3. Extraer horarios con Gemini Structured Outputs
-    extracted = extract_schedules_with_gemini(image_bytes, current_data)
+    extracted = extract_schedules_with_gemini(images_bytes, current_data)
     if not extracted:
         print("⚠️ No se pudo extraer el calendario con IA.")
         return
 
     # 4. Validar y fusionar sobre datos estáticos maestros
-    updated_data = merge_and_validate(current_data, extracted, image_hash, img_url)
+    updated_data = merge_and_validate(current_data, extracted, image_hash, img_urls[-1])
     if not updated_data:
         print("⚠️ Validación fallida: se conserva el pharmacies.json anterior.")
         return

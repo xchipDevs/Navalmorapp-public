@@ -1,4 +1,7 @@
 {
+    "updated_at": "2026-12-02T17:12:10.481395Z",
+    "source_image_url": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/11/Farmacias-de-guardia-Navalmoral-261125-270106-W.jpg?x10049",
+    "source_image_hash": "efd337622351c8b61ed00330dd582c8877461058b33a1b885a50a6d963b9d82f",
     "pharmacies": [
         {
             "id": "inmaculada_sanchez_guerrero",
@@ -7,8 +10,8 @@
             "phone": "927 53 47 17",
             "schedule": [
                 {
-                    "startDate": "2026-10-14",
-                    "endDate": "2026-10-21"
+                    "startDate": "2026-11-25",
+                    "endDate": "2026-12-02"
                 }
             ]
         },
@@ -20,8 +23,8 @@
             "notes": "Abierto todos los días de 9:30 a 22:00 h. Sábados desde las 10:30 h.",
             "schedule": [
                 {
-                    "startDate": "2026-10-21",
-                    "endDate": "2026-10-28"
+                    "startDate": "2026-12-02",
+                    "endDate": "2026-12-09"
                 }
             ]
         },
@@ -32,8 +35,8 @@
             "phone": "927 53 02 78",
             "schedule": [
                 {
-                    "startDate": "2026-10-28",
-                    "endDate": "2026-11-04"
+                    "startDate": "2026-12-09",
+                    "endDate": "2026-12-16"
                 }
             ]
         },
@@ -45,8 +48,8 @@
             "notes": "Guardias de 22:00 a 9:30 h, el resto del horario lo cubre Asunción Jiménez Martín-Neble (C/ Carnaval, 5).",
             "schedule": [
                 {
-                    "startDate": "2026-11-04",
-                    "endDate": "2026-11-11"
+                    "startDate": "2026-12-16",
+                    "endDate": "2026-12-23"
                 }
             ]
         },
@@ -57,8 +60,8 @@
             "phone": "927 53 11 90",
             "schedule": [
                 {
-                    "startDate": "2026-11-11",
-                    "endDate": "2026-11-18"
+                    "startDate": "2026-12-23",
+                    "endDate": "2026-12-30"
                 }
             ]
         },
@@ -69,8 +72,8 @@
             "phone": "927 53 03 77",
             "schedule": [
                 {
-                    "startDate": "2026-11-18",
-                    "endDate": "2026-11-25"
+                    "startDate": "2026-12-30",
+                    "endDate": "2027-01-06"
                 }
             ]
         }

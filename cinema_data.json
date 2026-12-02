@@ -1,35 +1,47 @@
 {
-  "generated_at": "2026-12-02T10:16:58.513274Z",
-  "expires_at": "2026-12-03T10:16:58.513274Z",
-  "version": "1.0",
+  "generated_at": "2026-12-02T17:12:31.778834Z",
+  "expires_at": "2026-12-03T17:12:31.778834Z",
+  "version": "1.1",
+  "source_hash": "154517be9dffaae4b4c3ba7b4a4ab85c8075f75424a96513bfa9a152cbd58a8b",
   "movies": [
     {
       "title": "EL DIRECTOR",
+      "rawTitle": "EL DIRECTOR",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/2hDvcWbWaCOkh8bwrVl0w6FJNog.jpg",
       "overview": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político.",
       "rating": 6.5,
       "releaseDate": "2026-11-20",
+      "genres": [
+        "Drama"
+      ],
       "duration": "113 min",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=Hu6Mi3uyFzg",
       "showtimes": {
-        "Miércoles 2 de diciembre": [
+        "Miércoles 2 de diciembre de 2026": [
           "20:45"
         ]
       }
     },
     {
       "title": "HECHIZO: BIENVENIDOS A HEXE",
+      "rawTitle": "HECHIZO: BIENVENIDOS A HEXE",
       "posterUrl": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "rating": 6.4,
+      "rating": 6.441,
       "releaseDate": "2026-11-25",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía",
+        "Familia",
+        "Comedia"
+      ],
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Miércoles 2 de diciembre": [
-          "17:00",
+        "Miércoles 2 de diciembre de 2026": [
           "19:00",
           "21:00"
         ]
@@ -37,15 +49,21 @@
     },
     {
       "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+      "rawTitle": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
       "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
       "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.663,
+      "rating": 7.7,
       "releaseDate": "2026-11-18",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Miércoles 2 de diciembre": [
+        "Miércoles 2 de diciembre de 2026": [
           "18:00"
         ]
       }
