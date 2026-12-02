@@ -1,177 +1,356 @@
+#!/usr/bin/env python3
+"""
+Pharmacy Duty Updater for Navalmorapp
+Scrapes the pharmacy schedule image, checks SHA-256 hash to skip unchanged images,
+uses Gemini with Structured Outputs to extract only schedule + notes, validates
+dates strictly, and merges onto static pharmacy data.
+"""
+
+import argparse
+import hashlib
+import json
 import os
 import sys
+from datetime import datetime, timezone
+from io import BytesIO
+from typing import Optional
+
 import requests
-import json
 from bs4 import BeautifulSoup
 from PIL import Image
-from io import BytesIO
+from pydantic import BaseModel, Field
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
-# Asegurar que la salida estándar use codificación UTF-8 para evitar errores de impresión con emojis
+# Asegurar salida UTF-8
 try:
-    sys.stdout.reconfigure(encoding='utf-8')
-    sys.stderr.reconfigure(encoding='utf-8')
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
 except AttributeError:
     pass
 
 # Cargar variables de entorno locales si existe .env
-dotenv_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env")
-if os.path.exists(dotenv_path):
-    with open(dotenv_path, "r", encoding="utf-8") as f:
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOTENV_PATH = os.path.join(BASE_DIR, ".env")
+if os.path.exists(DOTENV_PATH):
+    with open(DOTENV_PATH, "r", encoding="utf-8") as f:
         for line in f:
             if "=" in line and not line.strip().startswith("#"):
                 key, val = line.strip().split("=", 1)
-                os.environ[key.strip()] = val.strip()
+                os.environ.setdefault(key.strip(), val.strip())
 
 # Configuración
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) 
 URL_FARMACIAS = "https://puntodeencuentronavalmoral.es/farmacias-de-guardia-en-navalmoral-de-la-mata/"
-JSON_PATH = os.path.join(BASE_DIR, "pharmacies.json")
+ROOT_JSON_PATH = os.path.join(BASE_DIR, "pharmacies.json")
+ASSETS_JSON_PATH = os.path.join(BASE_DIR, "assets", "pharmacy", "pharmacies.json")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
-def scrape_image_url():
+GEMINI_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+]
+
+
+# --- Esquemas Pydantic para Structured Outputs ---
+
+class DutyRangeSchema(BaseModel):
+    startDate: str = Field(description="Fecha inicio de guardia inclusiva en formato YYYY-MM-DD (miércoles)")
+    endDate: str = Field(description="Fecha fin de guardia exclusiva en formato YYYY-MM-DD (miércoles siguiente)")
+
+
+class PharmacyScheduleUpdate(BaseModel):
+    id: str = Field(description="ID exacto de la farmacia según la lista proporcionada")
+    schedule: list[DutyRangeSchema] = Field(default_factory=list, description="Turnos de guardia de esta farmacia")
+    notes: Optional[str] = Field(default=None, description="Observaciones específicas si aparecen en la imagen")
+
+
+class PharmaciesScheduleResponse(BaseModel):
+    pharmacies: list[PharmacyScheduleUpdate]
+
+
+def build_http_session() -> requests.Session:
+    session = requests.Session()
+    retry = Retry(
+        total=3,
+        backoff_factor=0.8,
+        status_forcelist=[429, 500, 502, 503, 504],
+        allowed_methods=["GET"],
+    )
+    adapter = HTTPAdapter(max_retries=retry)
+    session.mount("http://", adapter)
+    session.mount("https://", adapter)
+    session.headers.update({
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        )
+    })
+    return session
+
+
+def resolve_json_path() -> str:
+    if os.path.exists(ROOT_JSON_PATH):
+        return ROOT_JSON_PATH
+    if os.path.exists(ASSETS_JSON_PATH):
+        return ASSETS_JSON_PATH
+    return ROOT_JSON_PATH
+
+
+def scrape_image_url(session: requests.Session) -> Optional[str]:
     """Busca la URL de la imagen de farmacias en la web."""
     print("🔍 Scraping web en busca de la imagen...")
-    headers = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
-    }
-    
     try:
-        response = requests.get(URL_FARMACIAS, headers=headers, timeout=15)
+        response = session.get(URL_FARMACIAS, timeout=15)
         response.raise_for_status()
-        soup = BeautifulSoup(response.text, 'html.parser')
-        
+        soup = BeautifulSoup(response.text, "html.parser")
+
         # Estrategia 1: Buscar imagen con alt text relevante
-        images = soup.find_all('img')
-        for img in images:
-            alt = img.get('alt', '').lower()
-            src = img.get('src')
-            if src and ('farmacias' in alt or 'guardia' in alt) and 'navalmoral' in alt:
+        for img in soup.find_all("img"):
+            alt = (img.get("alt") or "").lower()
+            src = img.get("data-src") or img.get("src")
+            if src and not src.startswith("data:") and ("farmacias" in alt or "guardia" in alt) and "navalmoral" in alt:
                 print(f"✅ Imagen encontrada: {src}")
                 return src
-        
-        # Estrategia 2: Buscar en la estructura específica
-        content_div = soup.find('div', class_='entry-content')
+
+        # Estrategia 2: Buscar primera imagen válida en el contenido principal
+        content_div = soup.find("div", class_="entry-content")
         if content_div:
-            img = content_div.find('img')
-            if img and img.get('src'):
-                print(f"✅ Imagen encontrada (por estructura): {img.get('src')}")
-                return img.get('src')
-        
+            for img in content_div.find_all("img"):
+                src = img.get("data-src") or img.get("src")
+                if src and not src.startswith("data:"):
+                    print(f"✅ Imagen encontrada (por estructura): {src}")
+                    return src
+
         print("❌ No se encontró ninguna imagen candidata.")
         return None
-        
     except Exception as e:
         print(f"⚠️ Error scraping web: {e}")
         return None
 
-def download_image(url):
-    """Descarga la imagen en memoria."""
+
+def download_image_bytes(session: requests.Session, url: str) -> Optional[bytes]:
+    """Descarga los bytes originales de la imagen."""
     print("⬇️ Descargando imagen...")
     try:
-        response = requests.get(url, timeout=15)
+        response = session.get(url, timeout=15)
         response.raise_for_status()
-        return Image.open(BytesIO(response.content))
+        # Verificar que es una imagen válida
+        Image.open(BytesIO(response.content)).verify()
+        return response.content
     except Exception as e:
         print(f"⚠️ Error descargando imagen: {e}")
         return None
 
-def update_json_with_gemini(image, current_json):
-    """Usa Gemini para actualizar el JSON basándose en la imagen."""
-    print("🤖 Procesando imagen con Gemini (Nuevo SDK)...")
-    
+
+def extract_schedules_with_gemini(image_bytes: bytes, current_json: dict) -> Optional[PharmaciesScheduleResponse]:
+    """Usa Gemini con Structured Outputs para extraer solo schedule y notes."""
+    print("🤖 Procesando imagen con Gemini (Structured Outputs)...")
+
     if not GEMINI_API_KEY:
         print("❌ Error: GEMINI_API_KEY no configurada.")
         return None
-        
-    try:
-        from google import genai
-        client = genai.Client(api_key=GEMINI_API_KEY)
-        
-        prompt = f"""
-        Eres un asistente encargado de actualizar los turnos de farmacias de guardia.
-        
-        Tengo este archivo JSON con la lista de farmacias y sus horarios antiguos:
-        ```json
-        {json.dumps(current_json, indent=2, ensure_ascii=False)}
-        ```
-        
-        TU TAREA:
-        1. Analiza la imagen proporcionada, que contiene el nuevo calendario de farmacias de guardia.
-        2. Extrae las nuevas fechas de guardia para cada farmacia.
-        3. Extrae las "notas" si aparecen específicas para alguna farmacia (ej: cambios de horario, turnos compartidos).
-        4. MANTÉN los campos estáticos intactos (id, name, address, phone).
-        5. ACTUALIZA solo:
-           - `schedule`: Lista de objetos {{"startDate": "YYYY-MM-DD", "endDate": "YYYY-MM-DD"}}.
-           - `notes`: String con observaciones si las hay en la imagen para esa farmacia. Si no hay, omite el campo.
-        6. IMPORTANTE - REGLA DE FECHAS:
-           - El cambio de turno se produce los MIÉRCOLES al iniciar la jornada laboral.
-           - `startDate` es INCLUSIVO: el primer día de guardia (siempre un miércoles).
-           - `endDate` es EXCLUSIVO: es el miércoles en que EMPIEZA el turno de la siguiente farmacia.
-           - Por ejemplo, si la imagen dice "4 al 11 de febrero", genera: startDate="2026-02-04", endDate="2026-02-11".
-             Esto significa que la farmacia está de guardia los días 4, 5, 6, 7, 8, 9 y 10. El día 11 ya NO es su turno.
-           - El endDate de una farmacia DEBE coincidir exactamente con el startDate de la siguiente farmacia.
-        7. IMPORTANTE: El año de la imagen puede ser {2026}. Asegúrate de usar el año correcto.
-        8. Retorna SOLO el JSON actualizado completo. Sin markdown, sin explicaciones.
-        """
-        
-        models_to_try = ['gemini-3.1-flash-lite', 'gemini-2.5-flash', 'gemini-2.0-flash']
-        
-        response = None
-        for model_name in models_to_try:
-            try:
-                print(f"🔄 Intentando con modelo: {model_name}...")
-                response = client.models.generate_content(
-                    model=model_name,
-                    contents=[prompt, image]
-                )
-                print(f"✅ ¡Éxito con {model_name}!")
-                break
-            except Exception as e:
-                print(f"⚠️ {model_name} falló o no existe: {e}")
-        
-        if not response:
-            print("❌ Todos los modelos fallaron.")
-            return None
-            
-        cleaned_response = response.text.replace('```json', '').replace('```', '').strip()
-        return json.loads(cleaned_response)
-    
-    except Exception as e:
-        print(f"⚠️ Error fatal en Gemini: {e}")
+
+    from google import genai
+    from google.genai import types
+
+    client = genai.Client(api_key=GEMINI_API_KEY)
+    image = Image.open(BytesIO(image_bytes))
+    current_year = datetime.now().year
+    today_iso = datetime.now().strftime("%Y-%m-%d")
+
+    # Solo enviamos catálogo mínimo de referencia (id, name, address) para evitar que reescriba datos estáticos
+    pharmacy_catalog = [
+        {"id": p["id"], "name": p["name"], "address": p["address"]}
+        for p in current_json.get("pharmacies", [])
+    ]
+
+    prompt = f"""Eres un asistente encargado de extraer los turnos de farmacias de guardia de Navalmoral de la Mata a partir de la imagen adjunta.
+Fecha actual de referencia: {today_iso} (año actual: {current_year}).
+
+Catálogo oficial de farmacias (DEBE usarse el campo `id` exacto):
+{json.dumps(pharmacy_catalog, indent=2, ensure_ascii=False)}
+
+REGLAS ESTRICTAS:
+1. Analiza la imagen con el calendario de farmacias de guardia.
+2. Para cada farmacia del catálogo, extrae todas las fechas de guardia que aparezcan en la imagen.
+3. Si alguna farmacia tiene observaciones/notas en la imagen (cambios de horario, turnos compartidos, etc.), inclúyelas en `notes`. Si no, deja `notes` en null.
+4. REGLA DE FECHAS:
+   - El cambio de turno se produce los MIÉRCOLES a las 9:30.
+   - `startDate` es INCLUSIVO (el miércoles que empieza el turno).
+   - `endDate` es EXCLUSIVO (el miércoles siguiente en que empieza la siguiente farmacia).
+   - Ejemplo: si la imagen dice "4 al 11 de febrero", devuelve startDate="{current_year}-02-04", endDate="{current_year}-02-11".
+   - El `endDate` de un turno DEBE coincidir exactamente con el `startDate` del turno consecutivo.
+5. Usa el año correcto ({current_year}, o {current_year + 1} si la imagen muestra meses del año siguiente como enero en diciembre)."""
+
+    config = types.GenerateContentConfig(
+        response_mime_type="application/json",
+        response_schema=PharmaciesScheduleResponse,
+        temperature=0.0,
+    )
+
+    for model_name in GEMINI_MODELS:
+        try:
+            print(f"  🔄 Intentando con modelo: {model_name}...")
+            response = client.models.generate_content(
+                model=model_name,
+                contents=[prompt, image],
+                config=config,
+            )
+            if response.parsed is not None:
+                print(f"  ✅ ¡Éxito con {model_name}!")
+                return response.parsed
+            if response.text:
+                parsed = PharmaciesScheduleResponse.model_validate_json(response.text)
+                print(f"  ✅ ¡Éxito (JSON validado) con {model_name}!")
+                return parsed
+        except Exception as e:
+            print(f"  ⚠️ {model_name} falló: {e}")
+
+    print("❌ Todos los modelos de Gemini fallaron.")
+    return None
+
+
+def merge_and_validate(
+    current_data: dict,
+    extracted: PharmaciesScheduleResponse,
+    image_hash: str,
+    image_url: str,
+) -> Optional[dict]:
+    """Fusiona schedule + notes sobre los datos estáticos maestros y valida coherencia."""
+    existing_pharmacies = current_data.get("pharmacies", [])
+    if not existing_pharmacies:
+        print("❌ El archivo pharmacies.json actual no contiene farmacias base.")
         return None
 
-def main():
-    # 1. Obtener imagen actual
-    img_url = scrape_image_url()
-    if not img_url:
-        return
-    
-    image = download_image(img_url)
-    if not image:
-        return
-        
-    # 2. Leer JSON actual
-    if not os.path.exists(JSON_PATH):
-        print(f"❌ No se encuentra el archivo {JSON_PATH}")
+    updates_by_id = {item.id: item for item in extracted.pharmacies}
+    valid_ids = {p["id"] for p in existing_pharmacies}
+    unknown_ids = set(updates_by_id.keys()) - valid_ids
+    if unknown_ids:
+        print(f"⚠️ IDs desconocidos devueltos por IA (se ignorarán): {unknown_ids}")
+
+    total_ranges = 0
+    all_intervals: list[tuple[datetime, datetime, str]] = []
+    merged_pharmacies = []
+
+    for base in existing_pharmacies:
+        pid = base["id"]
+        update = updates_by_id.get(pid)
+
+        validated_schedule = []
+        if update:
+            for rng in update.schedule:
+                try:
+                    start_dt = datetime.strptime(rng.startDate, "%Y-%m-%d")
+                    end_dt = datetime.strptime(rng.endDate, "%Y-%m-%d")
+                except ValueError:
+                    print(f"❌ Fecha con formato inválido para {pid}: {rng.startDate} -> {rng.endDate}")
+                    return None
+
+                delta_days = (end_dt - start_dt).days
+                if delta_days <= 0 or delta_days > 14:
+                    print(f"❌ Rango de días inválido ({delta_days} días) para {pid}: {rng.startDate} -> {rng.endDate}")
+                    return None
+
+                if start_dt.weekday() != 2 or end_dt.weekday() != 2:
+                    print(f"⚠️ Aviso: turno de {pid} no cae en miércoles ({rng.startDate} -> {rng.endDate})")
+
+                validated_schedule.append({"startDate": rng.startDate, "endDate": rng.endDate})
+                all_intervals.append((start_dt, end_dt, pid))
+                total_ranges += 1
+
+        # Preservar datos estáticos intactos (id, name, address, phone)
+        merged_entry = {
+            "id": base["id"],
+            "name": base["name"],
+            "address": base["address"],
+            "phone": base["phone"],
+        }
+
+        # Notas: usar nuevas si existen; si la IA no devuelve nota pero existía nota fija y no se actualizó, limpiar si None
+        note = update.notes.strip() if (update and update.notes and update.notes.strip()) else None
+        if note:
+            merged_entry["notes"] = note
+
+        # Ordenar turnos cronológicamente
+        validated_schedule.sort(key=lambda r: r["startDate"])
+        merged_entry["schedule"] = validated_schedule
+        merged_pharmacies.append(merged_entry)
+
+    if total_ranges == 0:
+        print("❌ Validación fallida: la IA no extrajo ningún turno válido. No se sobrescribirá el JSON.")
+        return None
+
+    # Comprobar huecos o solapamientos entre turnos consecutivos (solo aviso)
+    all_intervals.sort(key=lambda x: x[0])
+    for i in range(len(all_intervals) - 1):
+        _, end_a, pid_a = all_intervals[i]
+        start_b, _, pid_b = all_intervals[i + 1]
+        if end_a != start_b:
+            print(f"⚠️ Aviso de continuidad entre {pid_a} (fin {end_a.date()}) y {pid_b} (inicio {start_b.date()})")
+
+    now_iso = datetime.now(timezone.utc).replace(tzinfo=None).isoformat() + "Z"
+    return {
+        "updated_at": now_iso,
+        "source_image_url": image_url,
+        "source_image_hash": image_hash,
+        "pharmacies": merged_pharmacies,
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Actualizador de farmacias de guardia")
+    parser.add_argument("--force", action="store_true", help="Forzar reprocesamiento aunque la imagen no haya cambiado")
+    args = parser.parse_args()
+
+    json_path = resolve_json_path()
+    if not os.path.exists(json_path):
+        print(f"❌ No se encuentra el archivo {json_path}")
         print(f"📂 Directorio actual (cwd): {os.getcwd()}")
+        sys.exit(1)
+
+    with open(json_path, "r", encoding="utf-8") as f:
+        current_data = json.load(f)
+
+    session = build_http_session()
+
+    # 1. Buscar imagen en la web
+    img_url = scrape_image_url(session)
+    if not img_url:
+        print("ℹ️ No se encontró imagen nueva; se mantiene pharmacies.json actual.")
         return
 
-    with open(JSON_PATH, 'r', encoding='utf-8') as f:
-        current_data = json.load(f)
-        
-    # 3. Procesar con IA
-    updated_data = update_json_with_gemini(image, current_data)
-    
-    if updated_data:
-        # 4. Guardar cambios
-        try:
-            with open(JSON_PATH, 'w', encoding='utf-8') as f:
-                json.dump(updated_data, f, indent=4, ensure_ascii=False)
-            print("💾 pharmacies.json actualizado con éxito.")
-        except Exception as e:
-            print(f"❌ Error guardando JSON: {e}")
-    else:
-        print("⚠️ No se pudo actualizar el JSON.")
+    # 2. Descargar y calcular hash SHA-256
+    image_bytes = download_image_bytes(session, img_url)
+    if not image_bytes:
+        return
+
+    image_hash = hashlib.sha256(image_bytes).hexdigest()
+    if not args.force and current_data.get("source_image_hash") == image_hash:
+        print("✅ La imagen del calendario no ha cambiado. Omitiendo llamada a Gemini (0 tokens).")
+        return
+
+    # 3. Extraer horarios con Gemini Structured Outputs
+    extracted = extract_schedules_with_gemini(image_bytes, current_data)
+    if not extracted:
+        print("⚠️ No se pudo extraer el calendario con IA.")
+        return
+
+    # 4. Validar y fusionar sobre datos estáticos maestros
+    updated_data = merge_and_validate(current_data, extracted, image_hash, img_url)
+    if not updated_data:
+        print("⚠️ Validación fallida: se conserva el pharmacies.json anterior.")
+        return
+
+    # 5. Guardar cambios
+    try:
+        with open(json_path, "w", encoding="utf-8") as f:
+            json.dump(updated_data, f, indent=4, ensure_ascii=False)
+        print(f"💾 {os.path.basename(json_path)} actualizado y validado con éxito.")
+    except Exception as e:
+        print(f"❌ Error guardando JSON: {e}")
+        sys.exit(1)
+
 
 if __name__ == "__main__":
     main()
