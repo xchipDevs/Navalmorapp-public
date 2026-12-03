@@ -1,0 +1,43 @@
+name: Update Train Schedules
+
+on:
+  schedule:
+    # Diario a las 04:15 UTC (GTFS oficial de Renfe, 0 tokens IA)
+    - cron: '15 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
+jobs:
+  update-trains:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'scripts/requirements.txt'
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run train schedule updater
+        run: python scripts/update_trains.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "Trains Bot"
+          git config user.email "bot@navalmorapp.com"
+          git add trains_data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "🚆 Update train schedules [$(date +'%Y-%m-%d')]" && git push)

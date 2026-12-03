@@ -1,0 +1,43 @@
+name: Update Local Agenda
+
+on:
+  schedule:
+    # Cada 6 horas (WP REST API, 0 tokens IA)
+    - cron: '30 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
+jobs:
+  update-agenda:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'scripts/requirements.txt'
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run agenda scraper
+        run: python scripts/update_agenda.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "Agenda Bot"
+          git config user.email "bot@navalmorapp.com"
+          git add agenda_data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "🎉 Update local agenda [$(date +'%Y-%m-%d %H:%M')]" && git push)
