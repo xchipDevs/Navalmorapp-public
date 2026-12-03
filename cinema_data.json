@@ -1,25 +1,82 @@
 {
-  "generated_at": "2026-12-02T17:12:31.778834Z",
-  "expires_at": "2026-12-03T17:12:31.778834Z",
+  "generated_at": "2026-12-03T20:27:28.055752Z",
+  "expires_at": "2026-12-04T20:27:28.055752Z",
   "version": "1.1",
-  "source_hash": "154517be9dffaae4b4c3ba7b4a4ab85c8075f75424a96513bfa9a152cbd58a8b",
+  "source_hash": "a0f4735f1a1aae9f7e16cefe74ec0f61b5154a3305e6d2c97eca01baef1bce8d",
   "movies": [
     {
-      "title": "EL DIRECTOR",
-      "rawTitle": "EL DIRECTOR",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/2hDvcWbWaCOkh8bwrVl0w6FJNog.jpg",
-      "overview": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político.",
-      "rating": 6.5,
-      "releaseDate": "2026-11-20",
+      "title": "Ahora los suegros son ellos",
+      "rawTitle": "AHORA LOS SUEGROS SON ELLOS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "rating": 7.222,
+      "releaseDate": "2026-11-21",
       "genres": [
-        "Drama"
+        "Comedia",
+        "Romance"
       ],
-      "duration": "113 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=Hu6Mi3uyFzg",
+      "duration": "105 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=j0MROuSV-pA",
       "showtimes": {
-        "Miércoles 2 de diciembre de 2026": [
-          "20:45"
+        "Viernes 4 de diciembre de 2026": [
+          "19:00",
+          "21:00"
+        ],
+        "Sábado 5 de diciembre de 2026": [
+          "21:30"
+        ],
+        "Domingo 6 de diciembre de 2026": [
+          "18:00",
+          "20:00"
+        ],
+        "Lunes 7 de diciembre de 2026": [
+          "20:30"
+        ],
+        "Martes 8 de diciembre de 2026": [
+          "19:25"
+        ],
+        "Miércoles 9 de diciembre de 2026": [
+          "17:25",
+          "19:15"
+        ]
+      }
+    },
+    {
+      "title": "Desposados",
+      "rawTitle": "DESPOSADOS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg",
+      "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+      "rating": 0.0,
+      "releaseDate": "2026-12-04",
+      "genres": [
+        "Comedia"
+      ],
+      "duration": null,
+      "trailerUrl": null,
+      "showtimes": {
+        "Viernes 4 de diciembre de 2026": [
+          "20:30",
+          "22:00"
+        ],
+        "Sábado 5 de diciembre de 2026": [
+          "19:30"
+        ],
+        "Domingo 6 de diciembre de 2026": [
+          "19:00",
+          "22:00"
+        ],
+        "Lunes 7 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Martes 8 de diciembre de 2026": [
+          "17:30",
+          "21:30"
+        ],
+        "Miércoles 9 de diciembre de 2026": [
+          "19:00",
+          "21:15"
         ]
       }
     },
@@ -41,9 +98,23 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Miércoles 2 de diciembre de 2026": [
-          "19:00",
-          "21:00"
+        "Viernes 4 de diciembre de 2026": [
+          "18:30"
+        ],
+        "Sábado 5 de diciembre de 2026": [
+          "17:30"
+        ],
+        "Domingo 6 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Lunes 7 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Martes 8 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Miércoles 9 de diciembre de 2026": [
+          "17:00"
         ]
       }
     },
@@ -63,8 +134,45 @@
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Miércoles 2 de diciembre de 2026": [
+        "Sábado 5 de diciembre de 2026": [
+          "21:30"
+        ],
+        "Domingo 6 de diciembre de 2026": [
+          "21:30"
+        ],
+        "Lunes 7 de diciembre de 2026": [
+          "21:00"
+        ],
+        "Martes 8 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Miércoles 9 de diciembre de 2026": [
+          "21:00"
+        ]
+      }
+    },
+    {
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.444,
+      "releaseDate": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "showtimes": {
+        "Sábado 5 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Lunes 7 de diciembre de 2026": [
           "18:00"
+        ],
+        "Martes 8 de diciembre de 2026": [
+          "21:15"
         ]
       }
     }
