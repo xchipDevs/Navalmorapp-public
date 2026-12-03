@@ -204,7 +204,7 @@ def build_trains_schedule(session: requests.Session) -> dict[str, list[dict]]:
 
         day_trains = []
         for (_dep, _dir), candidates in grouped.items():
-            best = max(candidates, key=lambda c: c["priority"])
+            best = max(candidates, key=lambda c: (c["priority"], c["tripId"]))
             all_trip_ids = sorted({c["tripId"] for c in candidates})
             # Paradas intermedias destacadas (sin repetir destino final)
             intermediate = [s for s in best["nextStops"][:-1] if s != best["destination"]][:5]
