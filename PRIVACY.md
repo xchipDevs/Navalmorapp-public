@@ -28,7 +28,7 @@ Puedes borrar toda esta caché en cualquier momento desde **Configuración → B
 
 La información mostrada procede de fuentes públicas y abiertas:
 - Tablón de anuncios: [Sede Electrónica del Ayuntamiento de Navalmoral de la Mata](https://aytonavalmoral.sedelectronica.es/board/)
-- Carburantes: [Ministerio para la Transición Ecológica y el Reto Demográfico](https://geoportalgasolineras.es/)
+- Carburantes: [Ministerio para la Transición Ecológica y el Reto Demográfico (Geoportal)](https://geoportalgasolineras.es/geoportal-instalaciones/Inicio)
 - Trenes: [Renfe Open Data](https://data.renfe.com/) (licencia CC-BY-4.0)
 - Metadatos de cine: [The Movie Database (TMDB)](https://www.themoviedb.org/)
 - Farmacias y agenda local: [Punto de Encuentro Navalmoral](https://puntodeencuentronavalmoral.es/)
