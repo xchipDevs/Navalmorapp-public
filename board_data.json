@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-03T19:19:56.014262Z",
+  "updated_at": "2026-12-04T12:54:52.606123Z",
   "source_url": "https://aytonavalmoral.sedelectronica.es/board/",
-  "source_hash": "1bd35439bb45581504c813dc924d98010695e52c6a7083c031e8aa7d3043bfbb",
+  "source_hash": "43c9430b0a8da9076feac1047a1ad2b1118a9fa49854bfd1674ee1c47cc919d5",
   "announcements": [
+    {
+      "id": "551ff021-ef9a-428d-9c82-61f4d5558e98",
+      "title": "Anuncio BOE convocatoria Plaza de Trabajador/a Social",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "6512/2026",
+      "description": "Publicación BOE convocatoria para la provisión de una Plaza de Trabajador/a Social",
+      "publishedDate": "2026-12-04",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/551ff021-ef9a-428d-9c82-61f4d5558e98"
+    },
     {
       "id": "a42cd23c-074e-4817-a55c-f7942b4aa429",
       "title": "Anuncio BOE convocatoria plazas Administrativo/a libre y Oficial 1ª (mantenimiento promoción interna)",
