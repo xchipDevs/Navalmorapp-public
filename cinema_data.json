@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T01:30:10.249964Z",
-  "expires_at": "2026-12-07T01:30:10.249964Z",
+  "generated_at": "2026-12-06T22:39:32.513721Z",
+  "expires_at": "2026-12-07T22:39:32.513721Z",
   "version": "1.1",
-  "source_hash": "96a8a312714cc2478e8f44aa2a31505db988e3807c2ed850de3dd00fba2f360d",
+  "source_hash": "33f08100daf32a96fb9f720033ccde4f982e473b050b3f6d67179aad36059955",
   "movies": [
     {
       "title": "Ahora los suegros son ellos",
@@ -19,10 +19,6 @@
       "duration": "105 min",
       "trailerUrl": "https://www.youtube.com/watch?v=j0MROuSV-pA",
       "showtimes": {
-        "Domingo 6 de diciembre de 2026": [
-          "18:00",
-          "20:00"
-        ],
         "Lunes 7 de diciembre de 2026": [
           "20:30"
         ],
@@ -49,10 +45,6 @@
       "duration": null,
       "trailerUrl": null,
       "showtimes": {
-        "Domingo 6 de diciembre de 2026": [
-          "19:00",
-          "22:00"
-        ],
         "Lunes 7 de diciembre de 2026": [
           "19:00"
         ],
@@ -84,9 +76,6 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Domingo 6 de diciembre de 2026": [
-          "17:00"
-        ],
         "Lunes 7 de diciembre de 2026": [
           "17:00"
         ],
@@ -114,9 +103,6 @@
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Domingo 6 de diciembre de 2026": [
-          "21:30"
-        ],
         "Lunes 7 de diciembre de 2026": [
           "21:00"
         ],
