@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T21:28:16.737311Z",
-  "expires_at": "2026-12-08T21:28:16.737311Z",
+  "generated_at": "2026-12-08T23:11:32.113896Z",
+  "expires_at": "2026-12-09T23:11:32.113896Z",
   "version": "1.1",
-  "source_hash": "187ba7137dab1abee26e24814a9412a222cdd8a45bfd082c3e53b74cd72decd7",
+  "source_hash": "bc74c116d3794d4e866e38911e8795605258cb947cb91b84473b4b3cb08f4ac2",
   "movies": [
     {
       "title": "Ahora los suegros son ellos",
@@ -19,9 +19,6 @@
       "duration": "105 min",
       "trailerUrl": "https://www.youtube.com/watch?v=j0MROuSV-pA",
       "showtimes": {
-        "Martes 8 de diciembre de 2026": [
-          "19:25"
-        ],
         "Miércoles 9 de diciembre de 2026": [
           "17:25",
           "19:15"
@@ -42,10 +39,6 @@
       "duration": null,
       "trailerUrl": null,
       "showtimes": {
-        "Martes 8 de diciembre de 2026": [
-          "17:30",
-          "21:30"
-        ],
         "Miércoles 9 de diciembre de 2026": [
           "19:00",
           "21:15"
@@ -70,9 +63,6 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Martes 8 de diciembre de 2026": [
-          "17:00"
-        ],
         "Miércoles 9 de diciembre de 2026": [
           "17:00"
         ]
@@ -94,30 +84,8 @@
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Martes 8 de diciembre de 2026": [
-          "19:00"
-        ],
         "Miércoles 9 de diciembre de 2026": [
           "21:00"
-        ]
-      }
-    },
-    {
-      "title": "Ruega por nosotras",
-      "rawTitle": "RUEGA POR NOSOTRAS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "rating": 7.444,
-      "releaseDate": "2026-11-06",
-      "genres": [
-        "Drama"
-      ],
-      "duration": "136 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
-      "showtimes": {
-        "Martes 8 de diciembre de 2026": [
-          "21:15"
         ]
       }
     }
