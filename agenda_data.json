@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T21:06:26.467363Z",
+  "updated_at": "2026-12-09T11:51:41.828763Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "a0f76a614a537c659e46f2ae64043c4e673cd1539aea7dca8033bf3f9b16a7d9",
+  "source_hash": "e3b605a66ef8c8b6b77cb764d0ab40272004ec404cae01357e0bb2e0b4ea33da",
   "events": [
     {
       "id": "44223",
@@ -74,15 +74,6 @@
       "publishedDate": "2026-11-19",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/11/actividades-25n-navalmoral-2026-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-programa-tres-jornadas-de-actividades-con-motivo-del-25n/"
-    },
-    {
-      "id": "44019",
-      "title": "‘Aplausos a Teresa’ aborda la soledad no deseada con humor y emoción en Taktá",
-      "summary": "‘Aplausos a Teresa’ se representará el 6 de diciembre en el Espacio Cinético Taktá. | Entre Comillas Teatro El Espacio Cinético Taktá acogerá el domingo 6 de diciembre dos representaciones de Aplausos a Teresa, un…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-11-16",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/11/aplausos-a-teresa-takta-navalmoral-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/aplausos-a-teresa-aborda-la-soledad-no-deseada-con-humor-y-emocion-en-takta/"
     },
     {
       "id": "43959",
@@ -227,6 +218,15 @@
       "publishedDate": "2026-07-22",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/07/las-plazoletas-magicas-bohonal-presentacion-2026-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/bohonal-de-ibor-presenta-la-iii-edicion-de-las-plazoletas-magicas-con-cuatro-escenarios-y-una-exposicion-de-amancio-gonzalez/"
+    },
+    {
+      "id": "41176",
+      "title": "Conciertos, cine, teatro y folklore protagonizan el verano cultural de Navalmoral de la Mata",
+      "summary": "Cuatro carteles promocionales recogen diversas actividades de la programación «Cultura Estival» organizada en Navalmoral de la Mata durante los meses de julio y agosto. | Ayto. Navalmoral de la Mata La Concejalía de…",
+      "category": "Teatro",
+      "publishedDate": "2026-06-23",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/cultura-estival-navalmoral-2026-carteles-eventos-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/conciertos-cine-teatro-y-folklore-protagonizan-el-verano-cultural-de-navalmoral-de-la-mata/"
     }
   ]
 }
