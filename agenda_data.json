@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-09T11:51:41.828763Z",
+  "updated_at": "2026-12-10T23:21:05.246339Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "e3b605a66ef8c8b6b77cb764d0ab40272004ec404cae01357e0bb2e0b4ea33da",
+  "source_hash": "851e66aa1900d9c4231b00de85e1847fd7408700a586869038144f4052170c2d",
   "events": [
+    {
+      "id": "44255",
+      "title": "Taktá acogerá la proyección de cinco cortometrajes realizados en talleres de cine con móvil",
+      "summary": "Los talleres de Cine Exprés con Móvil han permitido a sus participantes experimentar las distintas fases de creación de un cortometraje. | Cuarta Encina Films El Espacio Cinético Taktá de Navalmoral de la Mata…",
+      "category": "Agenda Cultural",
+      "publishedDate": "2026-12-10",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/talleres-cine-movil-cuarta-encina-films-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/takta-acogera-la-proyeccion-de-cinco-cortometrajes-realizados-en-talleres-de-cine-con-movil/"
+    },
     {
       "id": "44223",
       "title": "Navalmoral de la Mata da la bienvenida a la Navidad con el encendido de su iluminación",
@@ -218,15 +227,6 @@
       "publishedDate": "2026-07-22",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/07/las-plazoletas-magicas-bohonal-presentacion-2026-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/bohonal-de-ibor-presenta-la-iii-edicion-de-las-plazoletas-magicas-con-cuatro-escenarios-y-una-exposicion-de-amancio-gonzalez/"
-    },
-    {
-      "id": "41176",
-      "title": "Conciertos, cine, teatro y folklore protagonizan el verano cultural de Navalmoral de la Mata",
-      "summary": "Cuatro carteles promocionales recogen diversas actividades de la programación «Cultura Estival» organizada en Navalmoral de la Mata durante los meses de julio y agosto. | Ayto. Navalmoral de la Mata La Concejalía de…",
-      "category": "Teatro",
-      "publishedDate": "2026-06-23",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/cultura-estival-navalmoral-2026-carteles-eventos-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/conciertos-cine-teatro-y-folklore-protagonizan-el-verano-cultural-de-navalmoral-de-la-mata/"
     }
   ]
 }
