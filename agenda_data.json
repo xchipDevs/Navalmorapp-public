@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-10T23:21:05.246339Z",
+  "updated_at": "2026-12-11T15:36:09.982969Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "851e66aa1900d9c4231b00de85e1847fd7408700a586869038144f4052170c2d",
+  "source_hash": "485e3c7beae24b2d950649bd9e1fef7bdb3570ea052fb466b6dae69779579c64",
   "events": [
+    {
+      "id": "44270",
+      "title": "El Medio Maratón de Navalmoral reunirá a cerca de 300 corredores este domingo",
+      "summary": "Faustino García Chaves, Ana Isabel Ruiz Romero y Jesús Manuel Amor López durante la presentación de las pruebas. | Ayto. Navalmoral de la Mata Navalmoral de la Mata celebrará este domingo, 13 de diciembre, una nueva…",
+      "category": "Agenda Cultural",
+      "publishedDate": "2026-12-11",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/medio-maraton-navalmoral-presentacion-2026-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/el-medio-maraton-de-navalmoral-reunira-a-cerca-de-300-corredores-este-domingo/"
+    },
     {
       "id": "44255",
       "title": "Taktá acogerá la proyección de cinco cortometrajes realizados en talleres de cine con móvil",
@@ -218,15 +227,6 @@
       "publishedDate": "2026-08-13",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/08/eclipse-solar-parcial-12-agosto-2026-navalmoral-de-la-mata-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/el-eclipse-solar-visto-desde-navalmoral-un-sutil-cambio-de-luz-sobre-la-ciudad/"
-    },
-    {
-      "id": "41474",
-      "title": "Bohonal de Ibor presenta la III edición de Las Plazoletas Mágicas con cuatro escenarios y una exposición de Amancio González",
-      "summary": "De izquierda a derecha, Alfred Cobami, Carlos Utrilla, Elisabeth Martín y Amancio González durante la presentación de la III edición de Las Plazoletas Mágicas de Bohonal, celebrada en Los Mármoles. | PdE El monumento…",
-      "category": "Fiestas y eventos",
-      "publishedDate": "2026-07-22",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/07/las-plazoletas-magicas-bohonal-presentacion-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/bohonal-de-ibor-presenta-la-iii-edicion-de-las-plazoletas-magicas-con-cuatro-escenarios-y-una-exposicion-de-amancio-gonzalez/"
     }
   ]
 }
