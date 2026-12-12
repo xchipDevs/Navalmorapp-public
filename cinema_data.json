@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T23:11:32.113896Z",
-  "expires_at": "2026-12-09T23:11:32.113896Z",
+  "generated_at": "2026-12-12T05:14:17.019242Z",
+  "expires_at": "2026-12-13T05:14:17.019242Z",
   "version": "1.1",
-  "source_hash": "bc74c116d3794d4e866e38911e8795605258cb947cb91b84473b4b3cb08f4ac2",
+  "source_hash": "8b9f183713a4765ae7d0d61244d78010839f762be9fc7caf8a8f3bf18f532648",
   "movies": [
     {
       "title": "Ahora los suegros son ellos",
@@ -19,9 +19,46 @@
       "duration": "105 min",
       "trailerUrl": "https://www.youtube.com/watch?v=j0MROuSV-pA",
       "showtimes": {
-        "Miércoles 9 de diciembre de 2026": [
-          "17:25",
-          "19:15"
+        "Sábado 12 de diciembre de 2026": [
+          "21:30"
+        ],
+        "Domingo 13 de diciembre de 2026": [
+          "18:00"
+        ],
+        "Lunes 14 de diciembre de 2026": [
+          "20:30"
+        ],
+        "Miércoles 16 de diciembre de 2026": [
+          "18:30"
+        ]
+      }
+    },
+    {
+      "title": "Club Kid",
+      "rawTitle": "CLUB KID",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+      "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
+      "rating": 7.867,
+      "releaseDate": "2026-11-04",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "duration": "122 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=guKEdb_iRXw",
+      "showtimes": {
+        "Sábado 12 de diciembre de 2026": [
+          "22:00"
+        ],
+        "Domingo 13 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Lunes 14 de diciembre de 2026": [
+          "20:00"
+        ],
+        "Miércoles 16 de diciembre de 2026": [
+          "19:00"
         ]
       }
     },
@@ -39,9 +76,20 @@
       "duration": null,
       "trailerUrl": null,
       "showtimes": {
-        "Miércoles 9 de diciembre de 2026": [
-          "19:00",
-          "21:15"
+        "Sábado 12 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Domingo 13 de diciembre de 2026": [
+          "20:00"
+        ],
+        "Lunes 14 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Martes 15 de diciembre de 2026": [
+          "18:30"
+        ],
+        "Miércoles 16 de diciembre de 2026": [
+          "20:30"
         ]
       }
     },
@@ -63,7 +111,16 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Miércoles 9 de diciembre de 2026": [
+        "Sábado 12 de diciembre de 2026": [
+          "17:30"
+        ],
+        "Domingo 13 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Lunes 14 de diciembre de 2026": [
+          "18:00"
+        ],
+        "Miércoles 16 de diciembre de 2026": [
           "17:00"
         ]
       }
@@ -84,8 +141,37 @@
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Miércoles 9 de diciembre de 2026": [
+        "Sábado 12 de diciembre de 2026": [
+          "19:30"
+        ],
+        "Domingo 13 de diciembre de 2026": [
           "21:00"
+        ],
+        "Miércoles 16 de diciembre de 2026": [
+          "21:00"
+        ]
+      }
+    },
+    {
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.444,
+      "releaseDate": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "showtimes": {
+        "Sábado 12 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Martes 15 de diciembre de 2026": [
+          "19:00",
+          "21:15"
         ]
       }
     }
