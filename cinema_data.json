@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T05:14:17.019242Z",
-  "expires_at": "2026-12-13T05:14:17.019242Z",
+  "generated_at": "2026-12-12T23:43:55.950329Z",
+  "expires_at": "2026-12-13T23:43:55.950329Z",
   "version": "1.1",
-  "source_hash": "8b9f183713a4765ae7d0d61244d78010839f762be9fc7caf8a8f3bf18f532648",
+  "source_hash": "c7b99d4148e54f22558df38f48f1a97d21c0504992c597303f06de0e68511620",
   "movies": [
     {
       "title": "Ahora los suegros son ellos",
@@ -19,9 +19,6 @@
       "duration": "105 min",
       "trailerUrl": "https://www.youtube.com/watch?v=j0MROuSV-pA",
       "showtimes": {
-        "Sábado 12 de diciembre de 2026": [
-          "21:30"
-        ],
         "Domingo 13 de diciembre de 2026": [
           "18:00"
         ],
@@ -48,9 +45,6 @@
       "duration": "122 min",
       "trailerUrl": "https://www.youtube.com/watch?v=guKEdb_iRXw",
       "showtimes": {
-        "Sábado 12 de diciembre de 2026": [
-          "22:00"
-        ],
         "Domingo 13 de diciembre de 2026": [
           "19:00"
         ],
@@ -76,9 +70,6 @@
       "duration": null,
       "trailerUrl": null,
       "showtimes": {
-        "Sábado 12 de diciembre de 2026": [
-          "17:00"
-        ],
         "Domingo 13 de diciembre de 2026": [
           "20:00"
         ],
@@ -111,9 +102,6 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Sábado 12 de diciembre de 2026": [
-          "17:30"
-        ],
         "Domingo 13 de diciembre de 2026": [
           "17:00"
         ],
@@ -141,9 +129,6 @@
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Sábado 12 de diciembre de 2026": [
-          "19:30"
-        ],
         "Domingo 13 de diciembre de 2026": [
           "21:00"
         ],
@@ -166,9 +151,6 @@
       "duration": "136 min",
       "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
       "showtimes": {
-        "Sábado 12 de diciembre de 2026": [
-          "19:00"
-        ],
         "Martes 15 de diciembre de 2026": [
           "19:00",
           "21:15"
