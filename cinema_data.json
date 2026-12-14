@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T03:23:38.284354Z",
-  "expires_at": "2026-12-15T03:23:38.284354Z",
+  "generated_at": "2026-12-14T20:28:52.918037Z",
+  "expires_at": "2026-12-15T20:28:52.918037Z",
   "version": "1.1",
-  "source_hash": "ab660b633addb2b8174fe395db87055e2f9a15316926c04fd74def75baeb2b05",
+  "source_hash": "168be6b8ed884847e5d64c5ca1485af44eafacd758caaaba732022ca4b495f1d",
   "movies": [
     {
       "title": "Ahora los suegros son ellos",
@@ -19,9 +19,6 @@
       "duration": "105 min",
       "trailerUrl": "https://www.youtube.com/watch?v=j0MROuSV-pA",
       "showtimes": {
-        "Lunes 14 de diciembre de 2026": [
-          "20:30"
-        ],
         "Miércoles 16 de diciembre de 2026": [
           "18:30"
         ]
@@ -42,9 +39,6 @@
       "duration": "122 min",
       "trailerUrl": "https://www.youtube.com/watch?v=guKEdb_iRXw",
       "showtimes": {
-        "Lunes 14 de diciembre de 2026": [
-          "20:00"
-        ],
         "Miércoles 16 de diciembre de 2026": [
           "19:00"
         ]
@@ -64,9 +58,6 @@
       "duration": null,
       "trailerUrl": null,
       "showtimes": {
-        "Lunes 14 de diciembre de 2026": [
-          "19:00"
-        ],
         "Martes 15 de diciembre de 2026": [
           "18:30"
         ],
@@ -93,11 +84,28 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Lunes 14 de diciembre de 2026": [
-          "18:00"
-        ],
         "Miércoles 16 de diciembre de 2026": [
           "17:00"
+        ]
+      }
+    },
+    {
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.444,
+      "releaseDate": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "showtimes": {
+        "Martes 15 de diciembre de 2026": [
+          "19:00",
+          "21:15"
         ]
       }
     },
@@ -119,26 +127,6 @@
       "showtimes": {
         "Miércoles 16 de diciembre de 2026": [
           "21:00"
-        ]
-      }
-    },
-    {
-      "title": "Ruega por nosotras",
-      "rawTitle": "RUEGA POR NOSOTRAS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "rating": 7.444,
-      "releaseDate": "2026-11-06",
-      "genres": [
-        "Drama"
-      ],
-      "duration": "136 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
-      "showtimes": {
-        "Martes 15 de diciembre de 2026": [
-          "19:00",
-          "21:15"
         ]
       }
     }
