@@ -1,26 +1,8 @@
 {
-  "updated_at": "2026-12-11T15:36:09.982969Z",
+  "updated_at": "2026-12-14T14:44:20.644411Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "485e3c7beae24b2d950649bd9e1fef7bdb3570ea052fb466b6dae69779579c64",
+  "source_hash": "01fb3b0f0508bf948f8f914e98a4ab74bca1c42dcd2dc96c07367f8393768442",
   "events": [
-    {
-      "id": "44270",
-      "title": "El Medio Maratón de Navalmoral reunirá a cerca de 300 corredores este domingo",
-      "summary": "Faustino García Chaves, Ana Isabel Ruiz Romero y Jesús Manuel Amor López durante la presentación de las pruebas. | Ayto. Navalmoral de la Mata Navalmoral de la Mata celebrará este domingo, 13 de diciembre, una nueva…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-12-11",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/medio-maraton-navalmoral-presentacion-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/el-medio-maraton-de-navalmoral-reunira-a-cerca-de-300-corredores-este-domingo/"
-    },
-    {
-      "id": "44255",
-      "title": "Taktá acogerá la proyección de cinco cortometrajes realizados en talleres de cine con móvil",
-      "summary": "Los talleres de Cine Exprés con Móvil han permitido a sus participantes experimentar las distintas fases de creación de un cortometraje. | Cuarta Encina Films El Espacio Cinético Taktá de Navalmoral de la Mata…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-12-10",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/talleres-cine-movil-cuarta-encina-films-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/takta-acogera-la-proyeccion-de-cinco-cortometrajes-realizados-en-talleres-de-cine-con-movil/"
-    },
     {
       "id": "44223",
       "title": "Navalmoral de la Mata da la bienvenida a la Navidad con el encendido de su iluminación",
@@ -49,15 +31,6 @@
       "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-dara-la-bienvenida-a-la-navidad-con-mas-de-treinta-actividades-y-un-nuevo-espectaculo-pirotecnico/"
     },
     {
-      "id": "44128",
-      "title": "El Teatro del Mercado acoge el VII Festival Benéfico de Navidad a favor de la AECC",
-      "summary": "Cartel del VII Festival Benéfico de Navidad, que se celebrará el 27 de noviembre en el Teatro del Mercado. | Cadena Ser Navalmoral El Teatro del Mercado de Navalmoral acogerá el viernes 27 de noviembre, a partir de…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-11-24",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/11/vii-festival-benefico-navidad-navalmoral-2026-portada-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/el-teatro-del-mercado-acoge-el-vii-festival-benefico-de-navidad-a-favor-de-la-aecc/"
-    },
-    {
       "id": "44095",
       "title": "El XXIX Festival Infantil de Navidad reunirá en Navalmoral a seis grupos de Coros y Danzas",
       "summary": "Adaptación del cartel del XXIX Festival Infantil de Navidad de Navalmoral. | Angelines/PdE El XXIX Festival Infantil de Navidad se celebrará el próximo 20 de diciembre en Navalmoral de la Mata con la participación de…",
@@ -83,15 +56,6 @@
       "publishedDate": "2026-11-19",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/11/carnaval-navalmoral-2027-ayudas-premios-carroza-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/el-ayuntamiento-destina-146-650-euros-al-carnaval-de-navalmoral-2027/"
-    },
-    {
-      "id": "44069",
-      "title": "Navalmoral programa tres jornadas de actividades con motivo del 25N",
-      "summary": "Programación municipal del 25N junto a imágenes de la concejala de Igualdad y de la lectura del manifiesto institucional en el Ayuntamiento de Navalmoral. | Ayto. Navalmoral de la Mata El Ayuntamiento de Navalmoral…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-11-19",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/11/actividades-25n-navalmoral-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-programa-tres-jornadas-de-actividades-con-motivo-del-25n/"
     },
     {
       "id": "43959",
@@ -146,15 +110,6 @@
       "publishedDate": "2026-10-20",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/10/danzextrema-2026-tres-coreografias-finalistas-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/ocho-coreografias-competiran-en-el-xiii-certamen-danzaxtrema-de-navalmoral/"
-    },
-    {
-      "id": "42803",
-      "title": "Navalmoral afronta octubre con un amplio programa de prevención y sensibilización frente al cáncer de mama",
-      "summary": "Ignacio Lucero, Jesús Amor y representantes de la AECC durante la presentación del programa de actividades por el cáncer de mama en Navalmoral. | Cedida El Ayuntamiento de Navalmoral de la Mata y la Asociación…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-10-02",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/10/navalmoral-programa-cancer-mama-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-afronta-octubre-con-un-amplio-programa-de-prevencion-y-sensibilizacion-frente-al-cancer-de-mama/"
     },
     {
       "id": "42745",
@@ -227,6 +182,51 @@
       "publishedDate": "2026-08-13",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/08/eclipse-solar-parcial-12-agosto-2026-navalmoral-de-la-mata-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/el-eclipse-solar-visto-desde-navalmoral-un-sutil-cambio-de-luz-sobre-la-ciudad/"
+    },
+    {
+      "id": "41474",
+      "title": "Bohonal de Ibor presenta la III edición de Las Plazoletas Mágicas con cuatro escenarios y una exposición de Amancio González",
+      "summary": "De izquierda a derecha, Alfred Cobami, Carlos Utrilla, Elisabeth Martín y Amancio González durante la presentación de la III edición de Las Plazoletas Mágicas de Bohonal, celebrada en Los Mármoles. | PdE El monumento…",
+      "category": "Fiestas y eventos",
+      "publishedDate": "2026-07-22",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/07/las-plazoletas-magicas-bohonal-presentacion-2026-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/bohonal-de-ibor-presenta-la-iii-edicion-de-las-plazoletas-magicas-con-cuatro-escenarios-y-una-exposicion-de-amancio-gonzalez/"
+    },
+    {
+      "id": "41176",
+      "title": "Conciertos, cine, teatro y folklore protagonizan el verano cultural de Navalmoral de la Mata",
+      "summary": "Cuatro carteles promocionales recogen diversas actividades de la programación «Cultura Estival» organizada en Navalmoral de la Mata durante los meses de julio y agosto. | Ayto. Navalmoral de la Mata La Concejalía de…",
+      "category": "Teatro",
+      "publishedDate": "2026-06-23",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/cultura-estival-navalmoral-2026-carteles-eventos-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/conciertos-cine-teatro-y-folklore-protagonizan-el-verano-cultural-de-navalmoral-de-la-mata/"
+    },
+    {
+      "id": "41165",
+      "title": "Bohonal de Ibor celebrará del 26 al 28 de junio las Fiestas de la Torre del Reloj con música, circo y actividades para todos los públicos",
+      "summary": "Cartel de las Fiestas de la Torre del Reloj «100+2» que se celebrarán en Bohonal de Ibor del 26 al 28 de junio de 2026. | Carlos Bohonal de Ibor dará la bienvenida al verano con una nueva edición de las Fiestas de la…",
+      "category": "Fiestas y eventos",
+      "publishedDate": "2026-06-22",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/fiestas-torre-reloj-100-2-bohonal-ibor-junio-2026-portada-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/bohonal-de-ibor-celebrara-del-26-al-28-de-junio-las-fiestas-de-la-torre-del-reloj-con-musica-circo-y-actividades-para-todos-los-publicos/"
+    },
+    {
+      "id": "41152",
+      "title": "La Noche de San Juan 2026 llenará de música y tradición la plaza Rafael Medina de Navalmoral",
+      "summary": "Adaptación del cartel anunciador de la Noche de San Juan 2026, que se celebrará el 23 de junio en la plaza Rafael Medina con actuaciones musicales y de danza organizadas por Coros y Danzas El Encinar. | Angelines/PdE…",
+      "category": "Fiestas y eventos",
+      "publishedDate": "2026-06-22",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/noche-san-juan-2026-navalmoral-plaza-rafael-medina-portada-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/la-noche-de-san-juan-2026-llenara-de-musica-y-tradicion-la-plaza-rafael-medina-de-navalmoral/"
+    },
+    {
+      "id": "41091",
+      "title": "Navalmoral reúne a cerca de 120 jóvenes en una jornada de robótica educativa marcada por el alto nivel y la convivencia",
+      "summary": "Foto de familia de autoridades, organizadores y participantes durante la celebración de la World Robot Olympiad en Navalmoral de la Mata. | ArcaDroidEx El pabellón Antonio Jara de Navalmoral de la Mata acogió este…",
+      "category": "Fiestas y eventos",
+      "publishedDate": "2026-06-16",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/world-robot-olympiad-navalmoral-mata-2026-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-reune-a-cerca-de-120-jovenes-en-una-jornada-de-robotica-educativa-marcada-por-el-alto-nivel-y-la-convivencia/"
     }
   ]
 }
