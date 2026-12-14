@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T23:43:55.950329Z",
-  "expires_at": "2026-12-13T23:43:55.950329Z",
+  "generated_at": "2026-12-14T03:23:38.284354Z",
+  "expires_at": "2026-12-15T03:23:38.284354Z",
   "version": "1.1",
-  "source_hash": "c7b99d4148e54f22558df38f48f1a97d21c0504992c597303f06de0e68511620",
+  "source_hash": "ab660b633addb2b8174fe395db87055e2f9a15316926c04fd74def75baeb2b05",
   "movies": [
     {
       "title": "Ahora los suegros son ellos",
@@ -19,9 +19,6 @@
       "duration": "105 min",
       "trailerUrl": "https://www.youtube.com/watch?v=j0MROuSV-pA",
       "showtimes": {
-        "Domingo 13 de diciembre de 2026": [
-          "18:00"
-        ],
         "Lunes 14 de diciembre de 2026": [
           "20:30"
         ],
@@ -45,9 +42,6 @@
       "duration": "122 min",
       "trailerUrl": "https://www.youtube.com/watch?v=guKEdb_iRXw",
       "showtimes": {
-        "Domingo 13 de diciembre de 2026": [
-          "19:00"
-        ],
         "Lunes 14 de diciembre de 2026": [
           "20:00"
         ],
@@ -70,9 +64,6 @@
       "duration": null,
       "trailerUrl": null,
       "showtimes": {
-        "Domingo 13 de diciembre de 2026": [
-          "20:00"
-        ],
         "Lunes 14 de diciembre de 2026": [
           "19:00"
         ],
@@ -102,9 +93,6 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Domingo 13 de diciembre de 2026": [
-          "17:00"
-        ],
         "Lunes 14 de diciembre de 2026": [
           "18:00"
         ],
@@ -129,9 +117,6 @@
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Domingo 13 de diciembre de 2026": [
-          "21:00"
-        ],
         "Miércoles 16 de diciembre de 2026": [
           "21:00"
         ]
