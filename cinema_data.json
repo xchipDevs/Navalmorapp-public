@@ -1,9 +1,47 @@
 {
-  "generated_at": "2026-12-14T20:28:52.918037Z",
-  "expires_at": "2026-12-15T20:28:52.918037Z",
+  "generated_at": "2026-12-15T18:34:25.462686Z",
+  "expires_at": "2026-12-16T18:34:25.462686Z",
   "version": "1.1",
-  "source_hash": "168be6b8ed884847e5d64c5ca1485af44eafacd758caaaba732022ca4b495f1d",
+  "source_hash": "5578522f3cc7dbe4d5517b399c42ed39ee5e86b2c5bff8962381382f09b17d10",
   "movies": [
+    {
+      "title": "Desposados",
+      "rawTitle": "DESPOSADOS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg",
+      "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+      "rating": 0.0,
+      "releaseDate": "2026-12-04",
+      "genres": [
+        "Comedia"
+      ],
+      "duration": null,
+      "trailerUrl": null,
+      "showtimes": {
+        "Miércoles 16 de diciembre de 2026": [
+          "20:30"
+        ]
+      }
+    },
+    {
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.444,
+      "releaseDate": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "showtimes": {
+        "Martes 15 de diciembre de 2026": [
+          "21:15"
+        ]
+      }
+    },
     {
       "title": "Ahora los suegros son ellos",
       "rawTitle": "AHORA LOS SUEGROS SON ELLOS",
@@ -45,28 +83,6 @@
       }
     },
     {
-      "title": "Desposados",
-      "rawTitle": "DESPOSADOS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg",
-      "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
-      "rating": 0.0,
-      "releaseDate": "2026-12-04",
-      "genres": [
-        "Comedia"
-      ],
-      "duration": null,
-      "trailerUrl": null,
-      "showtimes": {
-        "Martes 15 de diciembre de 2026": [
-          "18:30"
-        ],
-        "Miércoles 16 de diciembre de 2026": [
-          "20:30"
-        ]
-      }
-    },
-    {
       "title": "HECHIZO: BIENVENIDOS A HEXE",
       "rawTitle": "HECHIZO: BIENVENIDOS A HEXE",
       "posterUrl": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
@@ -86,26 +102,6 @@
       "showtimes": {
         "Miércoles 16 de diciembre de 2026": [
           "17:00"
-        ]
-      }
-    },
-    {
-      "title": "Ruega por nosotras",
-      "rawTitle": "RUEGA POR NOSOTRAS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "rating": 7.444,
-      "releaseDate": "2026-11-06",
-      "genres": [
-        "Drama"
-      ],
-      "duration": "136 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
-      "showtimes": {
-        "Martes 15 de diciembre de 2026": [
-          "19:00",
-          "21:15"
         ]
       }
     },
