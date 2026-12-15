@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-14T14:44:20.644411Z",
+  "updated_at": "2026-12-15T14:19:10.055710Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "01fb3b0f0508bf948f8f914e98a4ab74bca1c42dcd2dc96c07367f8393768442",
+  "source_hash": "1f3b9995fd91a338bdc74d6ebbd38dbcb6a92b655a3ea0b616ec55b747708a7e",
   "events": [
+    {
+      "id": "44281",
+      "title": "Fundación Mujeres organiza en Navalmoral un encuentro sobre planificación y crecimiento empresarial",
+      "summary": "Fundación Mujeres organiza el encuentro de networking empresarial el 17 de diciembre en Navalmoral. | Fundación Mujeres Fundación Mujeres celebrará el próximo 17 de diciembre en Navalmoral de la Mata un encuentro de…",
+      "category": "Agenda Cultural",
+      "publishedDate": "2026-12-15",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/networking-empresarial-navalmoral-fundacion-mujeres-01-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/fundacion-mujeres-organiza-en-navalmoral-un-encuentro-sobre-planificacion-y-crecimiento-empresarial/"
+    },
     {
       "id": "44223",
       "title": "Navalmoral de la Mata da la bienvenida a la Navidad con el encendido de su iluminación",
@@ -218,15 +227,6 @@
       "publishedDate": "2026-06-22",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/noche-san-juan-2026-navalmoral-plaza-rafael-medina-portada-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/la-noche-de-san-juan-2026-llenara-de-musica-y-tradicion-la-plaza-rafael-medina-de-navalmoral/"
-    },
-    {
-      "id": "41091",
-      "title": "Navalmoral reúne a cerca de 120 jóvenes en una jornada de robótica educativa marcada por el alto nivel y la convivencia",
-      "summary": "Foto de familia de autoridades, organizadores y participantes durante la celebración de la World Robot Olympiad en Navalmoral de la Mata. | ArcaDroidEx El pabellón Antonio Jara de Navalmoral de la Mata acogió este…",
-      "category": "Fiestas y eventos",
-      "publishedDate": "2026-06-16",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/world-robot-olympiad-navalmoral-mata-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-reune-a-cerca-de-120-jovenes-en-una-jornada-de-robotica-educativa-marcada-por-el-alto-nivel-y-la-convivencia/"
     }
   ]
 }
