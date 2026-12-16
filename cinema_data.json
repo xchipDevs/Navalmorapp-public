@@ -1,68 +1,9 @@
 {
-  "generated_at": "2026-12-16T09:08:05.095538Z",
-  "expires_at": "2026-12-17T09:08:05.095538Z",
+  "generated_at": "2026-12-16T20:49:30.984359Z",
+  "expires_at": "2026-12-17T20:49:30.984359Z",
   "version": "1.1",
-  "source_hash": "a6b87a5a5eff0ae4a7028ae0c38f65651408b7e6caae2c8737c7dfd387af954f",
+  "source_hash": "615d8a0ea8a70660a9020dc7fc65d2fa0fd3df5a44faabc1ec6e6c66169c68cb",
   "movies": [
-    {
-      "title": "Ahora los suegros son ellos",
-      "rawTitle": "AHORA LOS SUEGROS SON ELLOS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "rating": 7.222,
-      "releaseDate": "2026-11-21",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "duration": "105 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=j0MROuSV-pA",
-      "showtimes": {
-        "Miércoles 16 de diciembre de 2026": [
-          "18:30"
-        ]
-      }
-    },
-    {
-      "title": "Club Kid",
-      "rawTitle": "CLUB KID",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-      "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-      "rating": 7.867,
-      "releaseDate": "2026-11-04",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "duration": "122 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=guKEdb_iRXw",
-      "showtimes": {
-        "Miércoles 16 de diciembre de 2026": [
-          "19:00"
-        ]
-      }
-    },
-    {
-      "title": "Desposados",
-      "rawTitle": "DESPOSADOS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg",
-      "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
-      "rating": 0.0,
-      "releaseDate": "2026-12-04",
-      "genres": [
-        "Comedia"
-      ],
-      "duration": null,
-      "trailerUrl": null,
-      "showtimes": {
-        "Miércoles 16 de diciembre de 2026": [
-          "20:30"
-        ]
-      }
-    },
     {
       "title": "HECHIZO: BIENVENIDOS A HEXE",
       "rawTitle": "HECHIZO: BIENVENIDOS A HEXE",
@@ -81,8 +22,20 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Miércoles 16 de diciembre de 2026": [
+        "Viernes 18 de diciembre de 2026": [
+          "18:30"
+        ],
+        "Sábado 19 de diciembre de 2026": [
           "17:00"
+        ],
+        "Domingo 20 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Lunes 21 de diciembre de 2026": [
+          "17:30"
+        ],
+        "Martes 22 de diciembre de 2026": [
+          "17:30"
         ]
       }
     },
@@ -102,8 +55,107 @@
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Miércoles 16 de diciembre de 2026": [
-          "21:00"
+        "Viernes 18 de diciembre de 2026": [
+          "22:30"
+        ],
+        "Domingo 20 de diciembre de 2026": [
+          "21:15"
+        ],
+        "Martes 22 de diciembre de 2026": [
+          "21:30"
+        ]
+      }
+    },
+    {
+      "title": "El mal padre",
+      "rawTitle": "EL MAL PADRE",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
+      "overview": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños.",
+      "rating": 8.0,
+      "releaseDate": "2026-11-20",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "duration": "120 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
+      "showtimes": {
+        "Viernes 18 de diciembre de 2026": [
+          "20:30"
+        ],
+        "Sábado 19 de diciembre de 2026": [
+          "21:15"
+        ],
+        "Domingo 20 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Lunes 21 de diciembre de 2026": [
+          "21:45"
+        ],
+        "Martes 22 de diciembre de 2026": [
+          "19:30"
+        ]
+      }
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "rawTitle": "VENGADORES: DOOMSDAY",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "rating": 6.973,
+      "releaseDate": "2026-12-16",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "duration": "165 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
+      "showtimes": {
+        "Viernes 18 de diciembre de 2026": [
+          "19:00",
+          "21:45"
+        ],
+        "Sábado 19 de diciembre de 2026": [
+          "16:15",
+          "19:00",
+          "21:45"
+        ],
+        "Domingo 20 de diciembre de 2026": [
+          "18:00",
+          "20:45"
+        ],
+        "Lunes 21 de diciembre de 2026": [
+          "18:00",
+          "20:45"
+        ],
+        "Martes 22 de diciembre de 2026": [
+          "18:00",
+          "20:45"
+        ]
+      }
+    },
+    {
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.364,
+      "releaseDate": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "showtimes": {
+        "Sábado 19 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Lunes 21 de diciembre de 2026": [
+          "19:30"
         ]
       }
     }
