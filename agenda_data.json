@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-15T14:19:10.055710Z",
+  "updated_at": "2026-12-16T21:20:01.912290Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "1f3b9995fd91a338bdc74d6ebbd38dbcb6a92b655a3ea0b616ec55b747708a7e",
+  "source_hash": "f8c2a9bf48c16a50232975f85a874808ef6d74ff8fe72ab0d05678fa1f9b88d8",
   "events": [
+    {
+      "id": "44309",
+      "title": "El Certamen de Relatos de Invierno de la Fundación Concha alcanza su XXVIII edición con 222 obras recibidas",
+      "summary": "Imagen adaptada del cartel anunciador del XXVIII Certamen de Relatos de Invierno y Cuentos de Navidad de la Fundación Concha. | Fundación Concha La vigésimo octava edición del Certamen de Relatos de Invierno y…",
+      "category": "Agenda Cultural",
+      "publishedDate": "2026-12-16",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/xxviii-certamen-relatos-invierno-navidad-fundacion-concha-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/el-certamen-de-relatos-de-invierno-de-la-fundacion-concha-alcanza-su-xxviii-edicion-con-222-obras-recibidas/"
+    },
     {
       "id": "44281",
       "title": "Fundación Mujeres organiza en Navalmoral un encuentro sobre planificación y crecimiento empresarial",
@@ -218,15 +227,6 @@
       "publishedDate": "2026-06-22",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/fiestas-torre-reloj-100-2-bohonal-ibor-junio-2026-portada-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/bohonal-de-ibor-celebrara-del-26-al-28-de-junio-las-fiestas-de-la-torre-del-reloj-con-musica-circo-y-actividades-para-todos-los-publicos/"
-    },
-    {
-      "id": "41152",
-      "title": "La Noche de San Juan 2026 llenará de música y tradición la plaza Rafael Medina de Navalmoral",
-      "summary": "Adaptación del cartel anunciador de la Noche de San Juan 2026, que se celebrará el 23 de junio en la plaza Rafael Medina con actuaciones musicales y de danza organizadas por Coros y Danzas El Encinar. | Angelines/PdE…",
-      "category": "Fiestas y eventos",
-      "publishedDate": "2026-06-22",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/noche-san-juan-2026-navalmoral-plaza-rafael-medina-portada-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/la-noche-de-san-juan-2026-llenara-de-musica-y-tradicion-la-plaza-rafael-medina-de-navalmoral/"
     }
   ]
 }
