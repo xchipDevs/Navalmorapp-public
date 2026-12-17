@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-16T21:20:01.912290Z",
+  "updated_at": "2026-12-17T13:38:56.912172Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "f8c2a9bf48c16a50232975f85a874808ef6d74ff8fe72ab0d05678fa1f9b88d8",
+  "source_hash": "aaf0c7075cce5de4d1d9bd849e3d0ec6b376593950e491e578609aecc4390141",
   "events": [
+    {
+      "id": "44336",
+      "title": "El comercio moralo reparte 2.575 euros en premios durante la campaña de Navidad",
+      "summary": "Cartel anunciador de la campaña de Navidad 2026 del comercio moralo. | Iván La Asociación del Comercio Moralo, con la colaboración del Ayuntamiento de Navalmoral de la Mata, ha puesto en marcha su campaña de Navidad…",
+      "category": "Agenda Cultural",
+      "publishedDate": "2026-12-17",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/cartel-campana-navidad-comercio-moralo-2026-w-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/el-comercio-moralo-reparte-2-575-euros-en-premios-durante-la-campana-de-navidad/"
+    },
     {
       "id": "44309",
       "title": "El Certamen de Relatos de Invierno de la Fundación Concha alcanza su XXVIII edición con 222 obras recibidas",
@@ -218,15 +227,6 @@
       "publishedDate": "2026-06-23",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/cultura-estival-navalmoral-2026-carteles-eventos-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/conciertos-cine-teatro-y-folklore-protagonizan-el-verano-cultural-de-navalmoral-de-la-mata/"
-    },
-    {
-      "id": "41165",
-      "title": "Bohonal de Ibor celebrará del 26 al 28 de junio las Fiestas de la Torre del Reloj con música, circo y actividades para todos los públicos",
-      "summary": "Cartel de las Fiestas de la Torre del Reloj «100+2» que se celebrarán en Bohonal de Ibor del 26 al 28 de junio de 2026. | Carlos Bohonal de Ibor dará la bienvenida al verano con una nueva edición de las Fiestas de la…",
-      "category": "Fiestas y eventos",
-      "publishedDate": "2026-06-22",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/fiestas-torre-reloj-100-2-bohonal-ibor-junio-2026-portada-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/bohonal-de-ibor-celebrara-del-26-al-28-de-junio-las-fiestas-de-la-torre-del-reloj-con-musica-circo-y-actividades-para-todos-los-publicos/"
     }
   ]
 }
