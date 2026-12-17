@@ -1,9 +1,44 @@
 {
-  "generated_at": "2026-12-16T20:49:30.984359Z",
-  "expires_at": "2026-12-17T20:49:30.984359Z",
+  "generated_at": "2026-12-17T14:54:23.577020Z",
+  "expires_at": "2026-12-18T14:54:23.577020Z",
   "version": "1.1",
-  "source_hash": "615d8a0ea8a70660a9020dc7fc65d2fa0fd3df5a44faabc1ec6e6c66169c68cb",
+  "source_hash": "6caee137f53dc2cd5489114b24ef06246303e3c7601da262999dec08cf70acfb",
   "movies": [
+    {
+      "title": "El mal padre",
+      "rawTitle": "EL MAL PADRE",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
+      "overview": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños.",
+      "rating": 8.0,
+      "releaseDate": "2026-11-20",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "duration": "120 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
+      "showtimes": {
+        "Viernes 18 de diciembre de 2026": [
+          "20:30"
+        ],
+        "Sábado 19 de diciembre de 2026": [
+          "21:15"
+        ],
+        "Domingo 20 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Lunes 21 de diciembre de 2026": [
+          "21:45"
+        ],
+        "Martes 22 de diciembre de 2026": [
+          "19:30"
+        ],
+        "Miércoles 23 de diciembre de 2026": [
+          "21:45"
+        ]
+      }
+    },
     {
       "title": "HECHIZO: BIENVENIDOS A HEXE",
       "rawTitle": "HECHIZO: BIENVENIDOS A HEXE",
@@ -36,6 +71,9 @@
         ],
         "Martes 22 de diciembre de 2026": [
           "17:30"
+        ],
+        "Miércoles 23 de diciembre de 2026": [
+          "17:30"
         ]
       }
     },
@@ -63,38 +101,6 @@
         ],
         "Martes 22 de diciembre de 2026": [
           "21:30"
-        ]
-      }
-    },
-    {
-      "title": "El mal padre",
-      "rawTitle": "EL MAL PADRE",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
-      "overview": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños.",
-      "rating": 8.0,
-      "releaseDate": "2026-11-20",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "duration": "120 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
-      "showtimes": {
-        "Viernes 18 de diciembre de 2026": [
-          "20:30"
-        ],
-        "Sábado 19 de diciembre de 2026": [
-          "21:15"
-        ],
-        "Domingo 20 de diciembre de 2026": [
-          "19:00"
-        ],
-        "Lunes 21 de diciembre de 2026": [
-          "21:45"
-        ],
-        "Martes 22 de diciembre de 2026": [
-          "19:30"
         ]
       }
     },
@@ -134,6 +140,10 @@
         "Martes 22 de diciembre de 2026": [
           "18:00",
           "20:45"
+        ],
+        "Miércoles 23 de diciembre de 2026": [
+          "18:00",
+          "20:45"
         ]
       }
     },
@@ -155,6 +165,9 @@
           "19:00"
         ],
         "Lunes 21 de diciembre de 2026": [
+          "19:30"
+        ],
+        "Miércoles 23 de diciembre de 2026": [
           "19:30"
         ]
       }
