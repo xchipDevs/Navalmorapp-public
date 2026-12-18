@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T13:38:56.912172Z",
+  "updated_at": "2026-12-18T13:12:22.505424Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "aaf0c7075cce5de4d1d9bd849e3d0ec6b376593950e491e578609aecc4390141",
+  "source_hash": "3a34036e51639a120804cf758b9f15ce64582f9481f76256a66328f0f06111a3",
   "events": [
     {
       "id": "44336",
@@ -22,15 +22,6 @@
       "articleUrl": "https://puntodeencuentronavalmoral.es/el-certamen-de-relatos-de-invierno-de-la-fundacion-concha-alcanza-su-xxviii-edicion-con-222-obras-recibidas/"
     },
     {
-      "id": "44281",
-      "title": "Fundación Mujeres organiza en Navalmoral un encuentro sobre planificación y crecimiento empresarial",
-      "summary": "Fundación Mujeres organiza el encuentro de networking empresarial el 17 de diciembre en Navalmoral. | Fundación Mujeres Fundación Mujeres celebrará el próximo 17 de diciembre en Navalmoral de la Mata un encuentro de…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-12-15",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/networking-empresarial-navalmoral-fundacion-mujeres-01-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/fundacion-mujeres-organiza-en-navalmoral-un-encuentro-sobre-planificacion-y-crecimiento-empresarial/"
-    },
-    {
       "id": "44223",
       "title": "Navalmoral de la Mata da la bienvenida a la Navidad con el encendido de su iluminación",
       "summary": "El encendido de la iluminación navideña ha dado la bienvenida a la Navidad en Navalmoral de la Mata. | PdE Navalmoral de la Mata ha dado la bienvenida a la Navidad con el encendido de la iluminación navideña, en un…",
@@ -38,15 +29,6 @@
       "publishedDate": "2026-12-04",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/encendido-navidad-navalmoral-de-la-mata-2026-w-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-de-la-mata-da-la-bienvenida-a-la-navidad-con-el-encendido-de-su-iluminacion/"
-    },
-    {
-      "id": "44182",
-      "title": "La AECC organiza en Navalmoral un taller de duelo para afrontar la ausencia de un ser querido en Navidad",
-      "summary": "Adaptación del cartel del taller de duelo «Es Navidad y faltas tú» de la AECC en Navalmoral. | Marga La Asociación Española Contra el Cáncer (AECC) celebrará el próximo 16 de diciembre en Navalmoral de la Mata el…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-12-02",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/12/taller-duelo-navalmoral-es-navidad-y-faltas-tu-aecc-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/la-aecc-organiza-en-navalmoral-un-taller-de-duelo-para-afrontar-la-ausencia-de-un-ser-querido-en-navidad/"
     },
     {
       "id": "44177",
@@ -139,15 +121,6 @@
       "articleUrl": "https://puntodeencuentronavalmoral.es/ocho-coreografias-competiran-en-el-xiii-certamen-danzaxtrema-de-navalmoral/"
     },
     {
-      "id": "42745",
-      "title": "La Fundación Concha abre la convocatoria de su XXVIII Certamen de Relatos Breves de Invierno y Cuentos de Navidad",
-      "summary": "Fragmento del cartel anunciador del XXVIII Certamen de Relatos Breves de Invierno y Cuentos de Navidad. | Fundación Concha La Fundación Concha ha convocado una nueva edición de su Certamen de Relatos Breves de…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-09-29",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/09/xxviii-certamen-relatos-invierno-cuentos-navidad-fundacion-concha-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/la-fundacion-concha-abre-la-convocatoria-de-su-xxviii-certamen-de-relatos-breves-de-invierno-y-cuentos-de-navidad/"
-    },
-    {
       "id": "42681",
       "title": "La cuadrilla de Herrera de Sevilla gana el XXXIX Concurso de Albañilería",
       "summary": "Los ganadores del XXXIX Concurso de Albañilería junto al alcalde de Navalmoral y las Reinas del Carnaval 2026. | PdE La cuadrilla número 5, formada por los hermanos José Manuel y Francisco Álvarez Gómez, de Herrera…",
@@ -227,6 +200,33 @@
       "publishedDate": "2026-06-23",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/cultura-estival-navalmoral-2026-carteles-eventos-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/conciertos-cine-teatro-y-folklore-protagonizan-el-verano-cultural-de-navalmoral-de-la-mata/"
+    },
+    {
+      "id": "41165",
+      "title": "Bohonal de Ibor celebrará del 26 al 28 de junio las Fiestas de la Torre del Reloj con música, circo y actividades para todos los públicos",
+      "summary": "Cartel de las Fiestas de la Torre del Reloj «100+2» que se celebrarán en Bohonal de Ibor del 26 al 28 de junio de 2026. | Carlos Bohonal de Ibor dará la bienvenida al verano con una nueva edición de las Fiestas de la…",
+      "category": "Fiestas y eventos",
+      "publishedDate": "2026-06-22",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/fiestas-torre-reloj-100-2-bohonal-ibor-junio-2026-portada-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/bohonal-de-ibor-celebrara-del-26-al-28-de-junio-las-fiestas-de-la-torre-del-reloj-con-musica-circo-y-actividades-para-todos-los-publicos/"
+    },
+    {
+      "id": "41152",
+      "title": "La Noche de San Juan 2026 llenará de música y tradición la plaza Rafael Medina de Navalmoral",
+      "summary": "Adaptación del cartel anunciador de la Noche de San Juan 2026, que se celebrará el 23 de junio en la plaza Rafael Medina con actuaciones musicales y de danza organizadas por Coros y Danzas El Encinar. | Angelines/PdE…",
+      "category": "Fiestas y eventos",
+      "publishedDate": "2026-06-22",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/noche-san-juan-2026-navalmoral-plaza-rafael-medina-portada-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/la-noche-de-san-juan-2026-llenara-de-musica-y-tradicion-la-plaza-rafael-medina-de-navalmoral/"
+    },
+    {
+      "id": "41091",
+      "title": "Navalmoral reúne a cerca de 120 jóvenes en una jornada de robótica educativa marcada por el alto nivel y la convivencia",
+      "summary": "Foto de familia de autoridades, organizadores y participantes durante la celebración de la World Robot Olympiad en Navalmoral de la Mata. | ArcaDroidEx El pabellón Antonio Jara de Navalmoral de la Mata acogió este…",
+      "category": "Fiestas y eventos",
+      "publishedDate": "2026-06-16",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/world-robot-olympiad-navalmoral-mata-2026-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-reune-a-cerca-de-120-jovenes-en-una-jornada-de-robotica-educativa-marcada-por-el-alto-nivel-y-la-convivencia/"
     }
   ]
 }
