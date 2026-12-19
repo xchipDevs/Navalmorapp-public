@@ -1,16 +1,13 @@
 name: Update Ayuntamiento Board
 
 on:
-  schedule:
-    # Cada 6 horas (0 tokens IA, solo HTML estático)
-    - cron: '0 */6 * * *'
+  # Desactivado el schedule: aytonavalmoral.sedelectronica.es bloquea IPs cloud de EE. UU.
+  # La app Flutter consulta directamente https://aytonavalmoral.sedelectronica.es/board/ desde IP española
+  # y usa board_data.json únicamente como respaldo offline/extranjero.
   workflow_dispatch:
 
 permissions:
   contents: write
-
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
 
 jobs:
   update-board:
@@ -18,12 +15,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: 'pip'

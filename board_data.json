@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-10T12:57:00.653748Z",
+  "updated_at": "2026-12-19T14:32:20.092466Z",
   "source_url": "https://aytonavalmoral.sedelectronica.es/board/",
-  "source_hash": "6a357fae3488051db8f59041989fee5cb5d3e30ea29de323cbe449d174db83aa",
+  "source_hash": "d26297fbd39296e7b832e94d7564052e9f2ef067e89599c03cf0e5d7c0623aae",
   "announcements": [
+    {
+      "id": "fadce7bb-4593-4b27-9636-da7435ca7968",
+      "title": "Listado provisional sustitución PCEME26 NAVALMORAL SOCORRISTA",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "2460/2026",
+      "description": "listado PROVISIONAL SOCORRISTA .Programa PCEME 2026. Las reclamaciones serán presentadas en el SEXPE, preferentemente mediante correo electrónico ce.navalmoral@juntaex.es hasta las 14h del 21/12/2026 .",
+      "publishedDate": "2026-12-17",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/fadce7bb-4593-4b27-9636-da7435ca7968"
+    },
+    {
+      "id": "652c567c-b3e0-439a-92b8-7f6586890142",
+      "title": "LISTADO PROVISIONAL ITI ELECTRICO PCEME 2026 NAVALMORAL",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "2460/2026",
+      "description": "Listado Provisional ITI ELECTRICISTA PCEME 2026. Plazo de reclamaciones hasta las 14h del 21/12/2026 en el Sexpe o por mail: ce.navalmoral@juntaex.es",
+      "publishedDate": "2026-12-17",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/652c567c-b3e0-439a-92b8-7f6586890142"
+    },
+    {
+      "id": "e7223b83-1af9-43d3-a1c6-deaef6d1e8ec",
+      "title": "BOP-2026-5826",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "3475/2026",
+      "description": "Publicación en el BOP \"Constitución bolsa puesto de Auxiliar Administrativo\"",
+      "publishedDate": "2026-12-17",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/e7223b83-1af9-43d3-a1c6-deaef6d1e8ec"
+    },
+    {
+      "id": "ab568e11-a996-4be3-8efe-1e20a2c623d7",
+      "title": "Anuncio de la convocatoria Pleno ordinario 21-12-2026",
+      "category": "Órganos de gobierno",
+      "procedure": "Convocatoria de El Pleno",
+      "expediente": "PLN/2026/15",
+      "description": "",
+      "publishedDate": "2026-12-16",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/ab568e11-a996-4be3-8efe-1e20a2c623d7"
+    },
+    {
+      "id": "5ada4af1-105f-45a0-b6f4-85cdd0eb33c5",
+      "title": "Anuncio de la convocatoria",
+      "category": "Órganos de gobierno",
+      "procedure": "Convocatoria de La Comisión Especial de Cuentas",
+      "expediente": "CEC/2026/10",
+      "description": "Convocatoria Comisión Especial de Cuentas 17 de diciembre.",
+      "publishedDate": "2026-12-14",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/5ada4af1-105f-45a0-b6f4-85cdd0eb33c5"
+    },
+    {
+      "id": "94c9666f-efd3-45e6-903d-fdfc9b370161",
+      "title": "Anuncio constitución bolsa Auxiliar administrativo/a",
+      "category": "Anuncios",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "3475/2026",
+      "description": "Constitución Bolsa del puesto de Auxiliar Administrativo",
+      "publishedDate": "2026-12-14",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/94c9666f-efd3-45e6-903d-fdfc9b370161"
+    },
     {
       "id": "98c4553b-5465-4a44-9a38-9120fc97ffde",
       "title": "Anuncio de la convocatoria Comisión Informativa de Urbanismo, Obras Públicas, Medio Ambiente y Contratación 15-12-2026",
@@ -132,6 +192,76 @@
       "description": "Anexos Solicitud Subvenciones a las peñas que participen en el Carnaval del Campo Arañuelo 2027",
       "publishedDate": "2026-11-21",
       "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/3b2a5784-b02f-41ac-ac84-65f1d01e8a96"
+    },
+    {
+      "id": "0fb9ad11-a6d1-4a20-a2e3-ea62a489f8c4",
+      "title": "Publicación BOP modificación Vocal titular Tribunal Plaza de Arquitecto/a Técnico",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "1468/2026",
+      "description": "Publicación BOP, anuncio modificación Vocal titular Tribunal para la provisión de Una Plaza de Arquitecto/a Técnico",
+      "publishedDate": "2026-11-20",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/0fb9ad11-a6d1-4a20-a2e3-ea62a489f8c4"
+    },
+    {
+      "id": "a3853248-af15-42e9-942c-978d0c9e3145",
+      "title": "Publicación BOP Bolsa Tecnico Recursos humanos",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "5129/2026",
+      "description": "Publicación en BOP Constitución Bolsa del puesto de Técnico/a de Recursos Humanos",
+      "publishedDate": "2026-11-20",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/a3853248-af15-42e9-942c-978d0c9e3145"
+    },
+    {
+      "id": "4eb7142d-2dae-436d-bbb1-035f4fd78bba",
+      "title": "Anuncio Subvención Plan Provincial 2026 Diputación Provincial de Cáceres",
+      "category": "Ayudas y Subvenciones",
+      "procedure": "Subvenciones Solicitadas a Otra Administración",
+      "expediente": "9194/2025",
+      "description": "Anuncio Plan Provincial 2026. DIPUTACIÓN PROVINCIAL DE CÁCERES",
+      "publishedDate": "2026-11-19",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/4eb7142d-2dae-436d-bbb1-035f4fd78bba"
+    },
+    {
+      "id": "f51cc9c4-38df-4144-a0d6-d30df3f13a14",
+      "title": "Anuncio Subvención Plan Extraordinario II 2026 Diputación Provincial de Cáceres",
+      "category": "Ayudas y Subvenciones",
+      "procedure": "Subvenciones Solicitadas a Otra Administración",
+      "expediente": "5904/2026",
+      "description": "Anuncio subvención Plan Extraordinario II 2026. Diputación Provincial de Cáceres",
+      "publishedDate": "2026-11-19",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/f51cc9c4-38df-4144-a0d6-d30df3f13a14"
+    },
+    {
+      "id": "c37a15b9-e1b4-4481-8d93-f987b3af7909",
+      "title": "Anuncio Subvención Plan Extraordinario 2026 Diputación Provincial de Cáceres",
+      "category": "Ayudas y Subvenciones",
+      "procedure": "Subvenciones Solicitadas a Otra Administración",
+      "expediente": "3706/2026",
+      "description": "Anuncio Plan Extraordinario 2026. Diputación Provincial de Cáceres",
+      "publishedDate": "2026-11-19",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/c37a15b9-e1b4-4481-8d93-f987b3af7909"
+    },
+    {
+      "id": "e86ec244-f438-45b2-ad1d-db7a1de1a321",
+      "title": "ANUNCIO BASES DE SUBVENCIONES A LAS PEÑAS QUE PARTICIPEN EN EL CARNAVAL DEL CAMPO ARAÑUELO 2027",
+      "category": "Ayudas y Subvenciones",
+      "procedure": "Concesión de Subvenciones",
+      "expediente": "6275/2026",
+      "description": "",
+      "publishedDate": "2026-11-19",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/e86ec244-f438-45b2-ad1d-db7a1de1a321"
+    },
+    {
+      "id": "1be577af-2b72-439e-9a40-8d7b439fa13e",
+      "title": "ANUNCIO BASES DE LOS CONCURSOS DEL CARNAVAL DEL CAMPO ARAÑUELO 2027",
+      "category": "Ayudas y Subvenciones",
+      "procedure": "Concesión de Subvenciones",
+      "expediente": "6276/2026",
+      "description": "ANUNCIO DE LAS BASES DE LOS CONCURSOS DEL CARNAVAL DEL CAMPO ARAÑUELO 2027",
+      "publishedDate": "2026-11-19",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/1be577af-2b72-439e-9a40-8d7b439fa13e"
     }
   ]
 }
