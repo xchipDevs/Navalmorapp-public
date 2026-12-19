@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T13:12:22.505424Z",
+  "updated_at": "2026-12-19T14:33:03.712653Z",
   "source_url": "https://puntodeencuentronavalmoral.es/agenda/",
-  "source_hash": "3a34036e51639a120804cf758b9f15ce64582f9481f76256a66328f0f06111a3",
+  "source_hash": "ebb0f1be63792298c552f30b20158038b38f9ee3be23f9be5f968234463f9578",
   "events": [
     {
       "id": "44336",
@@ -148,15 +148,6 @@
       "articleUrl": "https://puntodeencuentronavalmoral.es/mas-de-14-000-euros-para-ampliar-la-programacion-de-san-miguel-con-actividades-para-jovenes-y-ninos/"
     },
     {
-      "id": "42416",
-      "title": "Otoño llega a Navalmoral con teatro, música, humor y nombres como Los Rebeldes, Amistades Peligrosas o Luis Piedrahita",
-      "summary": "Cristina Marcos, concejala de Cultura, durante la presentación de la programación cultural de otoño. | Ayto. Navalmoral de la Mata La Concejalía de Cultura de Navalmoral de la Mata ha presentado este jueves su…",
-      "category": "Agenda Cultural",
-      "publishedDate": "2026-09-17",
-      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/09/programacion-cultural-otono-navalmoral-cristina-marcos-2026-768x400.jpg",
-      "articleUrl": "https://puntodeencuentronavalmoral.es/otono-llega-a-navalmoral-con-teatro-musica-humor-y-nombres-como-los-rebeldes-amistades-peligrosas-o-luis-piedrahita/"
-    },
-    {
       "id": "42332",
       "title": "San Miguel 2026 añade la Orquesta Panorama a un programa que mantiene sus citas habituales y suma nuevas propuestas",
       "summary": "El alcalde de Navalmoral, Enrique Hueso, durante la presentación del programa de San Miguel 2026. | PdE La programación de San Miguel 2026 incluirá como principal novedad la actuación gratuita de la Orquesta…",
@@ -227,6 +218,15 @@
       "publishedDate": "2026-06-16",
       "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/world-robot-olympiad-navalmoral-mata-2026-768x400.jpg",
       "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-reune-a-cerca-de-120-jovenes-en-una-jornada-de-robotica-educativa-marcada-por-el-alto-nivel-y-la-convivencia/"
+    },
+    {
+      "id": "40919",
+      "title": "Navalmoral presenta una amplia programación de verano con actividades para infancia, juventud y conciliación familiar",
+      "summary": "La concejala de Juventud e Infancia, Paula González Morato, durante la presentación de las actividades incluidas en la programación Verano Joven 2026 de Navalmoral de la Mata. | Concejalía de Juventud El Ayuntamiento…",
+      "category": "Fiestas y eventos",
+      "publishedDate": "2026-06-04",
+      "imageUrl": "https://puntodeencuentronavalmoral.es/wp-content/uploads/2026/06/paula-gonzalez-morato-verano-joven-navalmoral-2026-768x400.jpg",
+      "articleUrl": "https://puntodeencuentronavalmoral.es/navalmoral-presenta-una-amplia-programacion-de-verano-con-actividades-para-infancia-juventud-y-conciliacion-familiar/"
     }
   ]
 }
