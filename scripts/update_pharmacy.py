@@ -12,9 +12,11 @@ import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+import unicodedata
+from datetime import date, datetime, timedelta, timezone
 from io import BytesIO
 from typing import Optional
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import requests
 from bs4 import BeautifulSoup
@@ -42,9 +44,20 @@ if os.path.exists(DOTENV_PATH):
 
 # Configuración
 URL_FARMACIAS = "https://puntodeencuentronavalmoral.es/farmacias-de-guardia-en-navalmoral-de-la-mata/"
+COF_CACERES_URL = "https://farmacias.cofcaceres.es/buscar-farmacias-por-municipios"
+COF_MUNICIPIO_NAVALMORAL = "114"
 ROOT_JSON_PATH = os.path.join(BASE_DIR, "pharmacies.json")
 ASSETS_JSON_PATH = os.path.join(BASE_DIR, "assets", "pharmacy", "pharmacies.json")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
+
+COF_NAME_TO_ID = {
+    "abad pallero": "ana_abad_pallero",
+    "jimenez martin": "asuncion_jimenez_martin_neble",
+    "mateo hinojal": "mateo_hinojal",
+    "rivero moreno": "rivero_moreno_ana_ma",
+    "sanchez guerrero": "inmaculada_sanchez_guerrero",
+    "marcos jerez": "virginia_marcos_jerez",
+}
 
 GEMINI_MODELS = [
     "gemini-3.5-flash-lite",
@@ -376,9 +389,168 @@ def merge_and_validate(
     }
 
 
+def _now_madrid() -> datetime:
+    try:
+        return datetime.now(ZoneInfo("Europe/Madrid"))
+    except ZoneInfoNotFoundError:
+        return datetime.now(timezone(timedelta(hours=1)))
+
+
+def _normalize_text(text: str) -> str:
+    nfkd = unicodedata.normalize("NFKD", text or "")
+    no_accents = "".join(ch for ch in nfkd if not unicodedata.combining(ch))
+    return re.sub(r"\s+", " ", no_accents).strip().lower()
+
+
+def current_shift_range(now_madrid: Optional[datetime] = None) -> tuple[date, date]:
+    """Devuelve (start_date, end_date) del turno vigente en Navalmoral (miércoles 9:30 -> miércoles 9:30)."""
+    now = now_madrid or _now_madrid()
+    effective_day = now.date()
+    if effective_day.weekday() == 2 and (now.hour < 9 or (now.hour == 9 and now.minute < 30)):
+        effective_day -= timedelta(days=1)
+    days_since_wed = (effective_day.weekday() - 2) % 7
+    start_day = effective_day - timedelta(days=days_since_wed)
+    end_day = start_day + timedelta(days=7)
+    return start_day, end_day
+
+
+def find_active_duty_in_data(data: dict, now_madrid: Optional[datetime] = None) -> Optional[str]:
+    """Devuelve el ID de la farmacia que cubre el turno actual en pharmacies.json, o None si está caducado."""
+    start_day, _ = current_shift_range(now_madrid)
+    start_iso = start_day.isoformat()
+    for p in data.get("pharmacies", []):
+        for rng in p.get("schedule", []):
+            s = rng.get("startDate", "")
+            e = rng.get("endDate", "")
+            if s and e and s <= start_iso < e:
+                return p.get("id")
+    return None
+
+
+def match_cof_name_to_id(cof_name: str, pharmacies: list[dict]) -> Optional[str]:
+    norm = _normalize_text(cof_name)
+    for needle, pid in COF_NAME_TO_ID.items():
+        if needle in norm:
+            return pid
+    for p in pharmacies:
+        p_norm = _normalize_text(p.get("name", ""))
+        tokens = [t for t in p_norm.split() if len(t) >= 4]
+        if tokens and sum(1 for t in tokens if t in norm) >= 2:
+            return p.get("id")
+    return None
+
+
+def fetch_cofcaceres_duty_pharmacy(session: requests.Session, pharmacies: list[dict]) -> Optional[str]:
+    """
+    Consulta el buscador oficial del COF Cáceres (farmacias.cofcaceres.es) para Navalmoral (id=114).
+    - Prioridad 1: farmacia con etiqueta 'En Servicio de Urgencias' (badge-warning).
+    - Prioridad 2: si no hay etiqueta de urgencias pero solo 1 farmacia figura como 'Abierta' (ej. tras las 22:00).
+    Devuelve el ID interno de la farmacia o None si no se puede determinar con certeza.
+    """
+    print("🏥 Consultando respaldo oficial en COF Cáceres...")
+    try:
+        r_get = session.get(COF_CACERES_URL, timeout=15)
+        r_get.raise_for_status()
+        m_token = re.search(r'name="_token"\s+value="([^"]+)"', r_get.text)
+        if not m_token:
+            print("⚠️ COF Cáceres: no se encontró el token CSRF en el formulario.")
+            return None
+
+        r_post = session.post(
+            COF_CACERES_URL,
+            data={
+                "_token": m_token.group(1),
+                "municipio_id": COF_MUNICIPIO_NAVALMORAL,
+                "buscar_abiertas": "1",
+            },
+            timeout=15,
+        )
+        r_post.raise_for_status()
+        soup = BeautifulSoup(r_post.text, "html.parser")
+
+        urgencias: list[str] = []
+        abiertas: list[str] = []
+        for badge in soup.select(".badge"):
+            status_txt = badge.get_text(" ", strip=True)
+            status_norm = _normalize_text(status_txt)
+            name_el = badge.find_previous("strong")
+            if not name_el:
+                continue
+            name_txt = name_el.get_text(" ", strip=True)
+            if "urgencia" in status_norm:
+                urgencias.append(name_txt)
+            elif "abierta" in status_norm:
+                abiertas.append(name_txt)
+
+        chosen_name: Optional[str] = None
+        if len(urgencias) == 1:
+            chosen_name = urgencias[0]
+            print(f"  ✅ Detectada 'En Servicio de Urgencias': {chosen_name}")
+        elif len(urgencias) > 1:
+            chosen_name = urgencias[0]
+            print(f"  ⚠️ Varias farmacias en urgencias ({urgencias}); usando {chosen_name}")
+        elif len(abiertas) == 1:
+            chosen_name = abiertas[0]
+            print(f"  ✅ Única farmacia abierta fuera de horario: {chosen_name}")
+        else:
+            print(
+                f"  ℹ️ COF Cáceres no distingue una única guardia a esta hora "
+                f"(urgencias={len(urgencias)}, abiertas={len(abiertas)})."
+            )
+            return None
+
+        pid = match_cof_name_to_id(chosen_name, pharmacies)
+        if not pid:
+            print(f"  ⚠️ No se pudo mapear '{chosen_name}' a ningún ID conocido.")
+            return None
+        print(f"  🔗 Mapeada a ID: {pid}")
+        return pid
+    except Exception as e:
+        print(f"⚠️ Error consultando COF Cáceres: {e}")
+        return None
+
+
+def apply_cofcaceres_fallback(current_data: dict, duty_id: str, now_madrid: Optional[datetime] = None) -> dict:
+    """Inserta o actualiza el turno vigente (miércoles -> miércoles) con el resultado oficial del COF Cáceres."""
+    start_day, end_day = current_shift_range(now_madrid)
+    start_iso = start_day.isoformat()
+    end_iso = end_day.isoformat()
+
+    updated_pharmacies = []
+    for base in current_data.get("pharmacies", []):
+        entry = dict(base)
+        schedule = [
+            r for r in base.get("schedule", [])
+            if not (r.get("startDate") == start_iso and r.get("endDate") == end_iso)
+        ]
+        if base.get("id") == duty_id:
+            schedule.append({"startDate": start_iso, "endDate": end_iso})
+        schedule.sort(key=lambda r: r.get("startDate", ""))
+        entry["schedule"] = schedule
+        updated_pharmacies.append(entry)
+
+    now_iso = datetime.now(timezone.utc).replace(tzinfo=None).isoformat() + "Z"
+    result = dict(current_data)
+    result["updated_at"] = now_iso
+    result["fallback_source"] = COF_CACERES_URL
+    result["pharmacies"] = updated_pharmacies
+    return result
+
+
+def save_json(json_path: str, payload: dict) -> None:
+    try:
+        with open(json_path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, indent=4, ensure_ascii=False)
+        print(f"💾 {os.path.basename(json_path)} guardado con éxito.")
+    except Exception as e:
+        print(f"❌ Error guardando JSON: {e}")
+        sys.exit(1)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Actualizador de farmacias de guardia")
     parser.add_argument("--force", action="store_true", help="Forzar reprocesamiento aunque la imagen no haya cambiado")
+    parser.add_argument("--check-cof", action="store_true", help="Consultar también COF Cáceres para verificar el turno vigente")
     args = parser.parse_args()
 
     json_path = resolve_json_path()
@@ -391,51 +563,63 @@ def main() -> None:
         current_data = json.load(f)
 
     session = build_http_session()
+    updated_from_image = False
 
-    # 1. Buscar imagen(es) vigentes en la web
+    # 1. Fuente principal: cartel multi-semana en Punto de Encuentro (Gemini Structured Outputs)
     img_urls = scrape_image_urls(session)
-    if not img_urls:
-        print("ℹ️ No se encontró imagen nueva; se mantiene pharmacies.json actual.")
-        return
+    if img_urls:
+        images_bytes = []
+        for url in img_urls:
+            b = download_image_bytes(session, url)
+            if b:
+                images_bytes.append(b)
 
-    # 2. Descargar y calcular hash SHA-256 combinado
-    images_bytes = []
-    for url in img_urls:
-        b = download_image_bytes(session, url)
-        if b:
-            images_bytes.append(b)
-    if not images_bytes:
-        return
+        if images_bytes:
+            hasher = hashlib.sha256()
+            for b in images_bytes:
+                hasher.update(b)
+            image_hash = hasher.hexdigest()
 
-    hasher = hashlib.sha256()
-    for b in images_bytes:
-        hasher.update(b)
-    image_hash = hasher.hexdigest()
+            if not args.force and current_data.get("source_image_hash") == image_hash:
+                print("✅ La imagen del calendario no ha cambiado. Omitiendo llamada a Gemini (0 tokens).")
+            else:
+                extracted = extract_schedules_with_gemini(images_bytes, current_data)
+                if extracted:
+                    updated_data = merge_and_validate(current_data, extracted, image_hash, img_urls[-1])
+                    if updated_data:
+                        current_data = updated_data
+                        updated_from_image = True
+                        save_json(json_path, current_data)
+                    else:
+                        print("⚠️ Validación fallida: se conserva el pharmacies.json anterior.")
+                else:
+                    print("⚠️ No se pudo extraer el calendario con IA.")
+    else:
+        print("ℹ️ No se encontró imagen nueva en Punto de Encuentro.")
 
-    if not args.force and current_data.get("source_image_hash") == image_hash:
-        print("✅ La imagen del calendario no ha cambiado. Omitiendo llamada a Gemini (0 tokens).")
-        return
-
-    # 3. Extraer horarios con Gemini Structured Outputs
-    extracted = extract_schedules_with_gemini(images_bytes, current_data)
-    if not extracted:
-        print("⚠️ No se pudo extraer el calendario con IA.")
-        return
-
-    # 4. Validar y fusionar sobre datos estáticos maestros
-    updated_data = merge_and_validate(current_data, extracted, image_hash, img_urls[-1])
-    if not updated_data:
-        print("⚠️ Validación fallida: se conserva el pharmacies.json anterior.")
-        return
-
-    # 5. Guardar cambios
-    try:
-        with open(json_path, "w", encoding="utf-8") as f:
-            json.dump(updated_data, f, indent=4, ensure_ascii=False)
-        print(f"💾 {os.path.basename(json_path)} actualizado y validado con éxito.")
-    except Exception as e:
-        print(f"❌ Error guardando JSON: {e}")
-        sys.exit(1)
+    # 2. Respaldo oficial automático (COF Cáceres) si el JSON actual NO cubre la semana vigente
+    #    (o verificación informativa cuando se solicita --check-cof).
+    active_duty_id = find_active_duty_in_data(current_data)
+    if active_duty_id is None:
+        print("⚠️ pharmacies.json no cubre el turno vigente. Activando respaldo oficial COF Cáceres...")
+        cof_duty_id = fetch_cofcaceres_duty_pharmacy(session, current_data.get("pharmacies", []))
+        if cof_duty_id:
+            fallback_data = apply_cofcaceres_fallback(current_data, cof_duty_id)
+            save_json(json_path, fallback_data)
+        else:
+            print("⚠️ Respaldo COF Cáceres no pudo determinar la guardia actual; se conserva el JSON anterior.")
+    elif args.check_cof:
+        cof_duty_id = fetch_cofcaceres_duty_pharmacy(session, current_data.get("pharmacies", []))
+        if cof_duty_id:
+            if cof_duty_id == active_duty_id:
+                print(f"✅ Verificación COF Cáceres coincide con pharmacies.json ({active_duty_id}).")
+            else:
+                print(
+                    f"⚠️ Discrepancia detectada: pharmacies.json indica '{active_duty_id}', "
+                    f"pero COF Cáceres marca '{cof_duty_id}' como de guardia."
+                )
+    elif not updated_from_image:
+        print(f"ℹ️ Turno vigente ya cubierto en pharmacies.json ({active_duty_id}).")
 
 
 if __name__ == "__main__":
