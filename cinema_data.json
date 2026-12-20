@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T22:48:12.742177Z",
-  "expires_at": "2026-12-20T22:48:12.742177Z",
+  "generated_at": "2026-12-20T16:55:11.497947Z",
+  "expires_at": "2026-12-21T16:55:11.497947Z",
   "version": "1.1",
-  "source_hash": "678ce70a8342bb3ee434a6cc1d08efce76e897d0fb5dd958ff542ad2c3075f2b",
+  "source_hash": "2207b00f48f06b8c052bdfe0227816bfe7d3db8f2048e5afe89ae42dad438173",
   "movies": [
     {
       "title": "El mal padre",
@@ -51,9 +51,6 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Domingo 20 de diciembre de 2026": [
-          "17:00"
-        ],
         "Lunes 21 de diciembre de 2026": [
           "17:30"
         ],
@@ -66,24 +63,26 @@
       }
     },
     {
-      "title": "Ruega por nosotras",
-      "rawTitle": "RUEGA POR NOSOTRAS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "rating": 7.364,
-      "releaseDate": "2026-11-06",
+      "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+      "rawTitle": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+      "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "rating": 7.7,
+      "releaseDate": "2026-11-18",
       "genres": [
-        "Drama"
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
       ],
-      "duration": "136 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "duration": "159 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Lunes 21 de diciembre de 2026": [
-          "19:30"
+        "Domingo 20 de diciembre de 2026": [
+          "21:15"
         ],
-        "Miércoles 23 de diciembre de 2026": [
-          "19:30"
+        "Martes 22 de diciembre de 2026": [
+          "21:30"
         ]
       }
     },
@@ -122,26 +121,24 @@
       }
     },
     {
-      "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-      "rawTitle": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
-      "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.7,
-      "releaseDate": "2026-11-18",
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.364,
+      "releaseDate": "2026-11-06",
       "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
+        "Drama"
       ],
-      "duration": "159 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
       "showtimes": {
-        "Domingo 20 de diciembre de 2026": [
-          "21:15"
+        "Lunes 21 de diciembre de 2026": [
+          "19:30"
         ],
-        "Martes 22 de diciembre de 2026": [
-          "21:30"
+        "Miércoles 23 de diciembre de 2026": [
+          "19:30"
         ]
       }
     }
