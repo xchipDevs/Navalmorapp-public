@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T23:06:00.055158Z",
-  "expires_at": "2026-12-21T23:06:00.055158Z",
+  "generated_at": "2026-12-21T17:38:10.166186Z",
+  "expires_at": "2026-12-22T17:38:10.166186Z",
   "version": "1.1",
-  "source_hash": "36824db6ba8a7b679f2e0e495eba4ebe04e42ab911263b639e3aefc3198c5346",
+  "source_hash": "982881c752ecd87f6ca1285a462ec4dc2d41f2aea862c7157808f24593e2b01f",
   "movies": [
     {
       "title": "El mal padre",
@@ -48,65 +48,11 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Lunes 21 de diciembre de 2026": [
-          "17:30"
-        ],
         "Martes 22 de diciembre de 2026": [
           "17:30"
         ],
         "Miércoles 23 de diciembre de 2026": [
           "17:30"
-        ]
-      }
-    },
-    {
-      "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-      "rawTitle": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
-      "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.7,
-      "releaseDate": "2026-11-18",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "duration": "159 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
-      "showtimes": {
-        "Martes 22 de diciembre de 2026": [
-          "21:30"
-        ]
-      }
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "rawTitle": "VENGADORES: DOOMSDAY",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "rating": 6.973,
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "duration": "165 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
-      "showtimes": {
-        "Lunes 21 de diciembre de 2026": [
-          "18:00",
-          "20:45"
-        ],
-        "Martes 22 de diciembre de 2026": [
-          "18:00",
-          "20:45"
-        ],
-        "Miércoles 23 de diciembre de 2026": [
-          "18:00",
-          "20:45"
         ]
       }
     },
@@ -129,6 +75,56 @@
         ],
         "Miércoles 23 de diciembre de 2026": [
           "19:30"
+        ]
+      }
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "rawTitle": "VENGADORES: DOOMSDAY",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "rating": 6.973,
+      "releaseDate": "2026-12-16",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "duration": "165 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
+      "showtimes": {
+        "Lunes 21 de diciembre de 2026": [
+          "20:45"
+        ],
+        "Martes 22 de diciembre de 2026": [
+          "18:00",
+          "20:45"
+        ],
+        "Miércoles 23 de diciembre de 2026": [
+          "18:00",
+          "20:45"
+        ]
+      }
+    },
+    {
+      "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+      "rawTitle": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+      "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "rating": 7.7,
+      "releaseDate": "2026-11-18",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "duration": "159 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
+      "showtimes": {
+        "Martes 22 de diciembre de 2026": [
+          "21:30"
         ]
       }
     }
