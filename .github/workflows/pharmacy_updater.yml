@@ -2,11 +2,11 @@ name: Update Pharmacy Data
 
 on:
   schedule:
-    # Diario a medianoche UTC (01:00/02:00 España, fuera de horario comercial para respaldo COF Cáceres)
+    # Diario a medianoche UTC (01:00/02:00 España, fuera de horario comercial)
     - cron: '0 0 * * *'
-    # Miércoles a las 21:15 UTC (22:15 invierno / 23:15 verano) para captar cambio de turno el mismo miércoles
+    # Miércoles a las 21:15 UTC (22:15 invierno / 23:15 verano) para captar el cambio de turno el mismo miércoles
     - cron: '15 21 * * 3'
-  workflow_dispatch:  # Permitir ejecución manual
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -31,10 +31,8 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
-      - name: Run pharmacy scraper
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/update_pharmacy.py --check-cof
+      - name: Run COF Caceres pharmacy updater
+        run: python scripts/update_pharmacy.py
 
       - name: Commit and push changes
         run: |
