@@ -6,6 +6,10 @@ search portal (farmacias.cofcaceres.es) for Navalmoral de la Mata (municipio_id=
 detects the pharmacy marked 'En Servicio de Urgencias' (or sole 'Abierta' outside
 regular hours), and updates the active Wednesday 9:30 -> Wednesday 9:30 shift in
 pharmacies.json (0 AI tokens, no third-party news sites).
+
+El COF solo publica la guardia del momento, así que las semanas aún sin confirmar se
+rellenan con la rueda habitual de 6 farmacias (marcadas con "estimated": true) y el COF
+las confirma o corrige cada noche.
 """
 
 import argparse
@@ -14,7 +18,7 @@ import os
 import re
 import sys
 import unicodedata
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, time, timedelta, timezone
 from typing import Optional
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
@@ -43,6 +47,23 @@ COF_NAME_TO_ID = {
     "sanchez guerrero": "inmaculada_sanchez_guerrero",
     "marcos jerez": "virginia_marcos_jerez",
 }
+
+# Orden habitual de las guardias semanales y miércoles en el que empieza una vuelta completa.
+ROTATION_ORDER = [
+    "inmaculada_sanchez_guerrero",
+    "asuncion_jimenez_martin_neble",
+    "ana_abad_pallero",
+    "mateo_hinojal",
+    "virginia_marcos_jerez",
+    "rivero_moreno_ana_ma",
+]
+ROTATION_ANCHOR = date(2026, 11, 25)
+ROTATION_WEEKS_AHEAD = 6
+
+# Franja en la que el COF distingue la farmacia de guardia. Fuera de ella hay otras abiertas
+# (p. ej. Asunción Jiménez, todos los días hasta las 22:00) que no son la de guardia.
+GUARD_START = time(22, 0)
+GUARD_END = time(9, 30)
 
 
 def build_http_session() -> requests.Session:
@@ -97,6 +118,12 @@ def current_shift_range(now_madrid: Optional[datetime] = None) -> tuple[date, da
     start_day = effective_day - timedelta(days=days_since_wed)
     end_day = start_day + timedelta(days=7)
     return start_day, end_day
+
+
+def is_guard_time(now_madrid: Optional[datetime] = None) -> bool:
+    """True entre las 22:00 y las 9:30 (hora de Madrid), cuando solo atiende la farmacia de guardia."""
+    now_time = (now_madrid or _now_madrid()).time()
+    return now_time >= GUARD_START or now_time < GUARD_END
 
 
 def find_active_duty_in_data(data: dict, now_madrid: Optional[datetime] = None) -> Optional[str]:
@@ -214,11 +241,11 @@ def apply_shift_update(current_data: dict, duty_id: str, now_madrid: Optional[da
             if not rs or not re_:
                 continue
             # Eliminar el turno vigente (para reemplazarlo por el oficial) o rangos ya caducados hace > 30 días
-            if rs == start_iso and re_ == end_iso:
+            if rs == start_iso:
                 continue
             if re_ < cutoff_iso:
                 continue
-            schedule.append({"startDate": rs, "endDate": re_})
+            schedule.append(dict(r))
 
         if base.get("id") == duty_id:
             schedule.append({"startDate": start_iso, "endDate": end_iso})
@@ -233,6 +260,75 @@ def apply_shift_update(current_data: dict, duty_id: str, now_madrid: Optional[da
         "source_url": COF_CACERES_URL,
         "pharmacies": updated_pharmacies,
     }
+
+
+def _rotation_index(start_day: date) -> int:
+    return ((start_day - ROTATION_ANCHOR).days // 7) % len(ROTATION_ORDER)
+
+
+def rotation_offset(pharmacies: list[dict], current_start: date) -> int:
+    """
+    Desfase de la rueda respecto al orden habitual, según los turnos ya confirmados.
+    Solo se acepta un desfase si lo comparten dos semanas confirmadas seguidas: así un cambio
+    puntual entre farmacias no altera las semanas siguientes, pero un cambio permanente sí.
+    """
+    offsets: dict[date, int] = {}
+    for p in pharmacies:
+        if p.get("id") not in ROTATION_ORDER:
+            continue
+        for r in p.get("schedule", []):
+            start_day = date.fromisoformat(r["startDate"])
+            if r.get("estimated") or start_day > current_start:
+                continue
+            offsets[start_day] = (
+                ROTATION_ORDER.index(p["id"]) - _rotation_index(start_day)
+            ) % len(ROTATION_ORDER)
+
+    for start_day in sorted(offsets, reverse=True):
+        if offsets.get(start_day - timedelta(days=7)) == offsets[start_day]:
+            return offsets[start_day]
+    return 0
+
+
+def fill_with_rotation(data: dict, now_madrid: Optional[datetime] = None) -> dict:
+    """Recalcula con la rueda el turno vigente y los siguientes que el COF aún no ha confirmado."""
+    current_start, _ = current_shift_range(now_madrid)
+    current_iso = current_start.isoformat()
+
+    pharmacies = []
+    for base in data.get("pharmacies", []):
+        entry = dict(base)
+        entry["schedule"] = [
+            dict(r)
+            for r in base.get("schedule", [])
+            if not (r.get("estimated") and r.get("startDate", "") >= current_iso)
+        ]
+        pharmacies.append(entry)
+
+    by_id = {p.get("id"): p for p in pharmacies}
+    offset = rotation_offset(pharmacies, current_start)
+    for week in range(ROTATION_WEEKS_AHEAD + 1):
+        start_day = current_start + timedelta(days=7 * week)
+        start_iso = start_day.isoformat()
+        if any(
+            r.get("startDate", "") <= start_iso < r.get("endDate", "")
+            for p in pharmacies
+            for r in p["schedule"]
+        ):
+            continue
+        duty_id = ROTATION_ORDER[(_rotation_index(start_day) + offset) % len(ROTATION_ORDER)]
+        if duty_id not in by_id:
+            print(f"  ⚠️ La farmacia '{duty_id}' de la rueda no existe en pharmacies.json.")
+            continue
+        by_id[duty_id]["schedule"].append({
+            "startDate": start_iso,
+            "endDate": (start_day + timedelta(days=7)).isoformat(),
+            "estimated": True,
+        })
+
+    for p in pharmacies:
+        p["schedule"].sort(key=lambda r: r.get("startDate", ""))
+    return {**data, "pharmacies": pharmacies}
 
 
 def save_json(json_path: str, payload: dict) -> None:
@@ -264,16 +360,30 @@ def main() -> None:
     existing_duty_id = find_active_duty_in_data(current_data)
     print(f"📅 Turno vigente: {start_day.isoformat()} -> {end_day.isoformat()} (actual en JSON: {existing_duty_id})")
 
-    cof_duty_id = fetch_cofcaceres_duty_pharmacy(session, current_data.get("pharmacies", []))
-    if not cof_duty_id:
-        print("ℹ️ No se pudo determinar una única guardia ahora; se conserva pharmacies.json sin cambios.")
+    cof_duty_id = None
+    if is_guard_time():
+        cof_duty_id = fetch_cofcaceres_duty_pharmacy(session, current_data.get("pharmacies", []))
+    else:
+        print("ℹ️ Fuera del horario de guardia (22:00-9:30) el COF no distingue la guardia; no se consulta.")
+
+    updated_data = current_data
+    if cof_duty_id:
+        if existing_duty_id and cof_duty_id != existing_duty_id:
+            print(f"🔁 El COF corrige el turno vigente: {existing_duty_id} -> {cof_duty_id}")
+        updated_data = apply_shift_update(current_data, cof_duty_id)
+    else:
+        print("ℹ️ Turno vigente sin confirmar ahora; se conserva el registrado o el previsto por la rueda.")
+    updated_data = fill_with_rotation(updated_data)
+
+    if (
+        not args.force
+        and updated_data["pharmacies"] == current_data.get("pharmacies")
+        and updated_data.get("source_url") == current_data.get("source_url")
+    ):
+        print("✅ Turnos sin cambios. 0 cambios.")
         return
 
-    if not args.force and cof_duty_id == existing_duty_id and current_data.get("source_url") == COF_CACERES_URL:
-        print(f"✅ Turno vigente sin cambios ({cof_duty_id}). 0 cambios.")
-        return
-
-    updated_data = apply_shift_update(current_data, cof_duty_id)
+    updated_data["updated_at"] = datetime.now(timezone.utc).replace(tzinfo=None).isoformat() + "Z"
     save_json(json_path, updated_data)
 
 

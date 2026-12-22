@@ -4,6 +4,8 @@ on:
   schedule:
     # Diario a medianoche UTC (01:00/02:00 España, fuera de horario comercial)
     - cron: '0 0 * * *'
+    # Segunda pasada nocturna a las 22:37 UTC (23:37 invierno / 00:37 verano) por si GitHub retrasa la otra hasta el día
+    - cron: '37 22 * * *'
     # Miércoles a las 21:15 UTC (22:15 invierno / 23:15 verano) para captar el cambio de turno el mismo miércoles
     - cron: '15 21 * * 3'
   workflow_dispatch:
