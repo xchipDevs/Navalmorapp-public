@@ -1,253 +1,10 @@
 {
-  "updated_at": "2026-12-21T11:43:54.511361Z",
+  "updated_at": "2026-12-22T11:28:14.618652Z",
   "station_id": "35206",
   "station_name": "Navalmoral de la Mata",
   "rt_feed_url": "https://gtfsrt.renfe.com/trip_updates_LD.json",
-  "source_hash": "031970e5e2f7d431d5ba827bbfad589d68c85406b718f815b34d837b02b954bf",
+  "source_hash": "07ff5823d919bfbc7ab69a7c156cfd1f723a21e0d3a5e70a27ca75af99ec0733",
   "days": {
-    "2026-12-21": [
-      {
-        "departureTime": "08:04",
-        "arrivalTime": "10:17",
-        "origin": "Cáceres",
-        "destination": "Madrid Atocha",
-        "direction": "madrid",
-        "trainType": "Regional",
-        "trainNumber": "17021",
-        "stops": [
-          "Oropesa de Toledo",
-          "Talavera",
-          "Torrijos",
-          "Illescas",
-          "Fuenlabrada"
-        ],
-        "tripIds": [
-          "1702112026-12-21"
-        ]
-      },
-      {
-        "departureTime": "08:38",
-        "arrivalTime": "11:07",
-        "origin": "Badajoz",
-        "destination": "Madrid Chamartín",
-        "direction": "madrid",
-        "trainType": "Intercity",
-        "trainNumber": "291",
-        "stops": [
-          "Talavera",
-          "Leganés",
-          "Madrid Atocha"
-        ],
-        "tripIds": [
-          "0029112026-12-21",
-          "0029122026-12-21",
-          "3709112026-12-20",
-          "3709122026-12-20"
-        ]
-      },
-      {
-        "departureTime": "09:44",
-        "arrivalTime": "12:15",
-        "origin": "Badajoz",
-        "destination": "Madrid Chamartín",
-        "direction": "madrid",
-        "trainType": "Intercity",
-        "trainNumber": "293",
-        "stops": [
-          "Oropesa de Toledo",
-          "Talavera",
-          "Torrijos",
-          "Leganés",
-          "Madrid Atocha"
-        ],
-        "tripIds": [
-          "0029312026-12-21",
-          "0029322026-12-21",
-          "3709312026-12-20",
-          "3709322026-12-20"
-        ]
-      },
-      {
-        "departureTime": "11:10",
-        "arrivalTime": "13:38",
-        "origin": "Madrid Chamartín",
-        "destination": "Badajoz",
-        "direction": "extremadura",
-        "trainType": "Intercity",
-        "trainNumber": "190",
-        "stops": [
-          "Monfragüe",
-          "Cáceres",
-          "Mérida",
-          "Montijo"
-        ],
-        "tripIds": [
-          "0019012026-12-21",
-          "0019022026-12-21",
-          "3709012026-12-20",
-          "3709022026-12-20"
-        ]
-      },
-      {
-        "departureTime": "13:09",
-        "arrivalTime": "20:15",
-        "origin": "Madrid Atocha",
-        "destination": "Sevilla",
-        "direction": "extremadura",
-        "trainType": "Regional",
-        "trainNumber": "35902",
-        "stops": [
-          "Monfragüe",
-          "Plasencia",
-          "Cáceres",
-          "Mérida",
-          "Calamonte"
-        ],
-        "tripIds": [
-          "1790212026-12-21",
-          "3590212026-12-21",
-          "3590232026-12-21"
-        ]
-      },
-      {
-        "departureTime": "15:15",
-        "arrivalTime": "17:33",
-        "origin": "Mérida",
-        "destination": "Madrid Atocha",
-        "direction": "madrid",
-        "trainType": "Regional",
-        "trainNumber": "17026",
-        "stops": [
-          "Oropesa de Toledo",
-          "Talavera",
-          "Torrijos",
-          "Illescas",
-          "Fuenlabrada"
-        ],
-        "tripIds": [
-          "1702612026-12-21"
-        ]
-      },
-      {
-        "departureTime": "16:49",
-        "arrivalTime": "19:15",
-        "origin": "Madrid Atocha",
-        "destination": "Mérida",
-        "direction": "extremadura",
-        "trainType": "Regional",
-        "trainNumber": "17012",
-        "stops": [
-          "Casatejada",
-          "Monfragüe",
-          "Plasencia",
-          "Cáceres"
-        ],
-        "tripIds": [
-          "1701212026-12-21"
-        ]
-      },
-      {
-        "departureTime": "17:46",
-        "arrivalTime": "20:16",
-        "origin": "Fuente del Arco",
-        "destination": "Madrid Atocha",
-        "direction": "madrid",
-        "trainType": "Regional",
-        "trainNumber": "35807",
-        "stops": [
-          "Oropesa de Toledo",
-          "Talavera",
-          "Torrijos",
-          "Illescas",
-          "Leganés"
-        ],
-        "tripIds": [
-          "1790712026-12-20",
-          "3580712026-12-20",
-          "3580752026-12-20"
-        ]
-      },
-      {
-        "departureTime": "18:50",
-        "arrivalTime": "21:15",
-        "origin": "Madrid Chamartín",
-        "destination": "Badajoz",
-        "direction": "extremadura",
-        "trainType": "Intercity",
-        "trainNumber": "192",
-        "stops": [
-          "Monfragüe",
-          "Cáceres",
-          "Mérida"
-        ],
-        "tripIds": [
-          "0019212026-12-21",
-          "0019222026-12-21",
-          "3749212026-12-20",
-          "3749222026-12-20"
-        ]
-      },
-      {
-        "departureTime": "20:15",
-        "arrivalTime": "22:33",
-        "origin": "Badajoz",
-        "destination": "Madrid Chamartín",
-        "direction": "madrid",
-        "trainType": "Intercity",
-        "trainNumber": "295",
-        "stops": [
-          "Oropesa de Toledo",
-          "Talavera",
-          "Torrijos",
-          "Leganés",
-          "Madrid Atocha"
-        ],
-        "tripIds": [
-          "0029512026-12-21",
-          "0029522026-12-21",
-          "3709512026-12-20",
-          "3709522026-12-20"
-        ]
-      },
-      {
-        "departureTime": "20:56",
-        "arrivalTime": "23:12",
-        "origin": "Madrid Chamartín",
-        "destination": "Badajoz",
-        "direction": "extremadura",
-        "trainType": "Intercity",
-        "trainNumber": "194",
-        "stops": [
-          "Plasencia",
-          "Cáceres"
-        ],
-        "tripIds": [
-          "0019412026-12-21",
-          "0019422026-12-21",
-          "3709412026-12-20",
-          "3709422026-12-20"
-        ]
-      },
-      {
-        "departureTime": "21:55",
-        "arrivalTime": "23:55",
-        "origin": "Madrid Atocha",
-        "destination": "Cáceres",
-        "direction": "extremadura",
-        "trainType": "Regional",
-        "trainNumber": "17018",
-        "stops": [
-          "Casatejada",
-          "Monfragüe",
-          "Plasencia",
-          "Mirabel",
-          "Casas de Millán"
-        ],
-        "tripIds": [
-          "1701812026-12-21"
-        ]
-      }
-    ],
     "2026-12-22": [
       {
         "departureTime": "08:04",
@@ -282,10 +39,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029112026-12-21",
-          "0029122026-12-21",
-          "3709112026-12-20",
-          "3709122026-12-20"
+          "0029112026-12-22",
+          "0029122026-12-22",
+          "3709112026-12-21",
+          "3709122026-12-21"
         ]
       },
       {
@@ -304,10 +61,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029312026-12-21",
-          "0029322026-12-21",
-          "3709312026-12-20",
-          "3709322026-12-20"
+          "0029312026-12-22",
+          "0029322026-12-22",
+          "3709312026-12-21",
+          "3709322026-12-21"
         ]
       },
       {
@@ -325,10 +82,10 @@
           "Montijo"
         ],
         "tripIds": [
-          "0019012026-12-21",
-          "0019022026-12-21",
-          "3709012026-12-20",
-          "3709022026-12-20"
+          "0019012026-12-22",
+          "0019022026-12-22",
+          "3709012026-12-21",
+          "3709022026-12-21"
         ]
       },
       {
@@ -405,9 +162,9 @@
           "Leganés"
         ],
         "tripIds": [
-          "1790712026-12-20",
-          "3580712026-12-20",
-          "3580752026-12-20"
+          "1790712026-12-21",
+          "3580712026-12-21",
+          "3580752026-12-21"
         ]
       },
       {
@@ -424,10 +181,10 @@
           "Mérida"
         ],
         "tripIds": [
-          "0019212026-12-21",
-          "0019222026-12-21",
-          "3749212026-12-20",
-          "3749222026-12-20"
+          "0019212026-12-22",
+          "0019222026-12-22",
+          "3749212026-12-21",
+          "3749222026-12-21"
         ]
       },
       {
@@ -446,10 +203,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029512026-12-21",
-          "0029522026-12-21",
-          "3709512026-12-20",
-          "3709522026-12-20"
+          "0029512026-12-22",
+          "0029522026-12-22",
+          "3709512026-12-21",
+          "3709522026-12-21"
         ]
       },
       {
@@ -465,10 +222,10 @@
           "Cáceres"
         ],
         "tripIds": [
-          "0019412026-12-21",
-          "0019422026-12-21",
-          "3709412026-12-20",
-          "3709422026-12-20"
+          "0019412026-12-22",
+          "0019422026-12-22",
+          "3709412026-12-21",
+          "3709422026-12-21"
         ]
       },
       {
@@ -525,10 +282,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029112026-12-21",
-          "0029122026-12-21",
-          "3709112026-12-20",
-          "3709122026-12-20"
+          "0029112026-12-22",
+          "0029122026-12-22",
+          "3709112026-12-21",
+          "3709122026-12-21"
         ]
       },
       {
@@ -547,10 +304,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029312026-12-21",
-          "0029322026-12-21",
-          "3709312026-12-20",
-          "3709322026-12-20"
+          "0029312026-12-22",
+          "0029322026-12-22",
+          "3709312026-12-21",
+          "3709322026-12-21"
         ]
       },
       {
@@ -568,10 +325,10 @@
           "Montijo"
         ],
         "tripIds": [
-          "0019012026-12-21",
-          "0019022026-12-21",
-          "3709012026-12-20",
-          "3709022026-12-20"
+          "0019012026-12-22",
+          "0019022026-12-22",
+          "3709012026-12-21",
+          "3709022026-12-21"
         ]
       },
       {
@@ -648,9 +405,9 @@
           "Leganés"
         ],
         "tripIds": [
-          "1790712026-12-20",
-          "3580712026-12-20",
-          "3580752026-12-20"
+          "1790712026-12-21",
+          "3580712026-12-21",
+          "3580752026-12-21"
         ]
       },
       {
@@ -667,10 +424,10 @@
           "Mérida"
         ],
         "tripIds": [
-          "0019212026-12-21",
-          "0019222026-12-21",
-          "3749212026-12-20",
-          "3749222026-12-20"
+          "0019212026-12-22",
+          "0019222026-12-22",
+          "3749212026-12-21",
+          "3749222026-12-21"
         ]
       },
       {
@@ -689,10 +446,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029512026-12-21",
-          "0029522026-12-21",
-          "3709512026-12-20",
-          "3709522026-12-20"
+          "0029512026-12-22",
+          "0029522026-12-22",
+          "3709512026-12-21",
+          "3709522026-12-21"
         ]
       },
       {
@@ -708,10 +465,10 @@
           "Cáceres"
         ],
         "tripIds": [
-          "0019412026-12-21",
-          "0019422026-12-21",
-          "3709412026-12-20",
-          "3709422026-12-20"
+          "0019412026-12-22",
+          "0019422026-12-22",
+          "3709412026-12-21",
+          "3709422026-12-21"
         ]
       },
       {
@@ -768,10 +525,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029112026-12-21",
-          "0029122026-12-21",
-          "3709112026-12-20",
-          "3709122026-12-20"
+          "0029112026-12-22",
+          "0029122026-12-22",
+          "3709112026-12-21",
+          "3709122026-12-21"
         ]
       },
       {
@@ -790,10 +547,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029312026-12-21",
-          "0029322026-12-21",
-          "3709312026-12-20",
-          "3709322026-12-20"
+          "0029312026-12-22",
+          "0029322026-12-22",
+          "3709312026-12-21",
+          "3709322026-12-21"
         ]
       },
       {
@@ -811,10 +568,10 @@
           "Montijo"
         ],
         "tripIds": [
-          "0019012026-12-21",
-          "0019022026-12-21",
-          "3709012026-12-20",
-          "3709022026-12-20"
+          "0019012026-12-22",
+          "0019022026-12-22",
+          "3709012026-12-21",
+          "3709022026-12-21"
         ]
       },
       {
@@ -891,9 +648,9 @@
           "Leganés"
         ],
         "tripIds": [
-          "1790712026-12-20",
-          "3580712026-12-20",
-          "3580752026-12-20"
+          "1790712026-12-21",
+          "3580712026-12-21",
+          "3580752026-12-21"
         ]
       },
       {
@@ -910,10 +667,10 @@
           "Mérida"
         ],
         "tripIds": [
-          "0019212026-12-21",
-          "0019222026-12-21",
-          "3749212026-12-20",
-          "3749222026-12-20"
+          "0019212026-12-22",
+          "0019222026-12-22",
+          "3749212026-12-21",
+          "3749222026-12-21"
         ]
       }
     ],
@@ -977,9 +734,9 @@
           "Leganés"
         ],
         "tripIds": [
-          "1790712026-12-20",
-          "3580712026-12-20",
-          "3580752026-12-20"
+          "1790712026-12-21",
+          "3580712026-12-21",
+          "3580752026-12-21"
         ]
       },
       {
@@ -996,10 +753,10 @@
           "Mérida"
         ],
         "tripIds": [
-          "0019212026-12-21",
-          "0019222026-12-21",
-          "3749212026-12-20",
-          "3749222026-12-20"
+          "0019212026-12-22",
+          "0019222026-12-22",
+          "3749212026-12-21",
+          "3749222026-12-21"
         ]
       },
       {
@@ -1082,10 +839,10 @@
           "Montijo"
         ],
         "tripIds": [
-          "0019032026-12-21",
-          "0019042026-12-21",
-          "3709032026-12-20",
-          "3709042026-12-20"
+          "0019032026-12-22",
+          "0019042026-12-22",
+          "3709032026-12-21",
+          "3709042026-12-21"
         ]
       },
       {
@@ -1125,9 +882,9 @@
           "Leganés"
         ],
         "tripIds": [
-          "1790712026-12-20",
-          "3580712026-12-20",
-          "3580752026-12-20"
+          "1790712026-12-21",
+          "3580712026-12-21",
+          "3580752026-12-21"
         ]
       },
       {
@@ -1144,10 +901,10 @@
           "Mérida"
         ],
         "tripIds": [
-          "0019212026-12-21",
-          "0019222026-12-21",
-          "3749212026-12-20",
-          "3749222026-12-20"
+          "0019212026-12-22",
+          "0019222026-12-22",
+          "3749212026-12-21",
+          "3749222026-12-21"
         ]
       },
       {
@@ -1164,10 +921,10 @@
           "Madrid Atocha"
         ],
         "tripIds": [
-          "0029712026-12-21",
-          "0029722026-12-21",
-          "3709712026-12-20",
-          "3709722026-12-20"
+          "0029712026-12-22",
+          "0029722026-12-22",
+          "3709712026-12-21",
+          "3709722026-12-21"
         ]
       }
     ],
@@ -1268,9 +1025,9 @@
           "Leganés"
         ],
         "tripIds": [
-          "1790712026-12-20",
-          "3580712026-12-20",
-          "3580752026-12-20"
+          "1790712026-12-21",
+          "3580712026-12-21",
+          "3580752026-12-21"
         ]
       },
       {
@@ -1287,10 +1044,253 @@
           "Mérida"
         ],
         "tripIds": [
-          "0019212026-12-21",
-          "0019222026-12-21",
-          "3749212026-12-20",
-          "3749222026-12-20"
+          "0019212026-12-22",
+          "0019222026-12-22",
+          "3749212026-12-21",
+          "3749222026-12-21"
+        ]
+      },
+      {
+        "departureTime": "20:15",
+        "arrivalTime": "22:33",
+        "origin": "Badajoz",
+        "destination": "Madrid Chamartín",
+        "direction": "madrid",
+        "trainType": "Intercity",
+        "trainNumber": "295",
+        "stops": [
+          "Oropesa de Toledo",
+          "Talavera",
+          "Torrijos",
+          "Leganés",
+          "Madrid Atocha"
+        ],
+        "tripIds": [
+          "0029512026-12-25",
+          "0029522026-12-25",
+          "3709512026-12-25",
+          "3709522026-12-25"
+        ]
+      },
+      {
+        "departureTime": "20:56",
+        "arrivalTime": "23:12",
+        "origin": "Madrid Chamartín",
+        "destination": "Badajoz",
+        "direction": "extremadura",
+        "trainType": "Intercity",
+        "trainNumber": "194",
+        "stops": [
+          "Plasencia",
+          "Cáceres"
+        ],
+        "tripIds": [
+          "0019412026-12-25",
+          "0019422026-12-25",
+          "3709412026-12-25",
+          "3709422026-12-25"
+        ]
+      },
+      {
+        "departureTime": "21:55",
+        "arrivalTime": "23:55",
+        "origin": "Madrid Atocha",
+        "destination": "Cáceres",
+        "direction": "extremadura",
+        "trainType": "Regional",
+        "trainNumber": "17018",
+        "stops": [
+          "Casatejada",
+          "Monfragüe",
+          "Plasencia",
+          "Mirabel",
+          "Casas de Millán"
+        ],
+        "tripIds": [
+          "1701812026-12-21"
+        ]
+      }
+    ],
+    "2026-12-28": [
+      {
+        "departureTime": "08:04",
+        "arrivalTime": "10:17",
+        "origin": "Cáceres",
+        "destination": "Madrid Atocha",
+        "direction": "madrid",
+        "trainType": "Regional",
+        "trainNumber": "17021",
+        "stops": [
+          "Oropesa de Toledo",
+          "Talavera",
+          "Torrijos",
+          "Illescas",
+          "Fuenlabrada"
+        ],
+        "tripIds": [
+          "1702112026-12-28"
+        ]
+      },
+      {
+        "departureTime": "08:38",
+        "arrivalTime": "11:07",
+        "origin": "Badajoz",
+        "destination": "Madrid Chamartín",
+        "direction": "madrid",
+        "trainType": "Intercity",
+        "trainNumber": "291",
+        "stops": [
+          "Talavera",
+          "Leganés",
+          "Madrid Atocha"
+        ],
+        "tripIds": [
+          "0029112026-12-26",
+          "0029122026-12-26",
+          "3709112026-12-26",
+          "3709122026-12-26"
+        ]
+      },
+      {
+        "departureTime": "09:44",
+        "arrivalTime": "12:15",
+        "origin": "Badajoz",
+        "destination": "Madrid Chamartín",
+        "direction": "madrid",
+        "trainType": "Intercity",
+        "trainNumber": "293",
+        "stops": [
+          "Oropesa de Toledo",
+          "Talavera",
+          "Torrijos",
+          "Leganés",
+          "Madrid Atocha"
+        ],
+        "tripIds": [
+          "0029312026-12-26",
+          "0029322026-12-26",
+          "3709312026-12-26",
+          "3709322026-12-26"
+        ]
+      },
+      {
+        "departureTime": "11:10",
+        "arrivalTime": "13:38",
+        "origin": "Madrid Chamartín",
+        "destination": "Badajoz",
+        "direction": "extremadura",
+        "trainType": "Intercity",
+        "trainNumber": "190",
+        "stops": [
+          "Monfragüe",
+          "Cáceres",
+          "Mérida",
+          "Montijo"
+        ],
+        "tripIds": [
+          "0019012026-12-26",
+          "0019022026-12-26",
+          "3709012026-12-26",
+          "3709022026-12-26"
+        ]
+      },
+      {
+        "departureTime": "13:09",
+        "arrivalTime": "20:15",
+        "origin": "Madrid Atocha",
+        "destination": "Sevilla",
+        "direction": "extremadura",
+        "trainType": "Regional",
+        "trainNumber": "35902",
+        "stops": [
+          "Monfragüe",
+          "Plasencia",
+          "Cáceres",
+          "Mérida",
+          "Calamonte"
+        ],
+        "tripIds": [
+          "1790212026-12-21",
+          "3590212026-12-21",
+          "3590232026-12-21"
+        ]
+      },
+      {
+        "departureTime": "15:15",
+        "arrivalTime": "17:33",
+        "origin": "Mérida",
+        "destination": "Madrid Atocha",
+        "direction": "madrid",
+        "trainType": "Regional",
+        "trainNumber": "17026",
+        "stops": [
+          "Oropesa de Toledo",
+          "Talavera",
+          "Torrijos",
+          "Illescas",
+          "Fuenlabrada"
+        ],
+        "tripIds": [
+          "1702612026-12-21"
+        ]
+      },
+      {
+        "departureTime": "16:49",
+        "arrivalTime": "19:15",
+        "origin": "Madrid Atocha",
+        "destination": "Mérida",
+        "direction": "extremadura",
+        "trainType": "Regional",
+        "trainNumber": "17012",
+        "stops": [
+          "Casatejada",
+          "Monfragüe",
+          "Plasencia",
+          "Cáceres"
+        ],
+        "tripIds": [
+          "1701212026-12-21"
+        ]
+      },
+      {
+        "departureTime": "17:46",
+        "arrivalTime": "20:16",
+        "origin": "Fuente del Arco",
+        "destination": "Madrid Atocha",
+        "direction": "madrid",
+        "trainType": "Regional",
+        "trainNumber": "35807",
+        "stops": [
+          "Oropesa de Toledo",
+          "Talavera",
+          "Torrijos",
+          "Illescas",
+          "Leganés"
+        ],
+        "tripIds": [
+          "1790712026-12-21",
+          "3580712026-12-21",
+          "3580752026-12-21"
+        ]
+      },
+      {
+        "departureTime": "18:50",
+        "arrivalTime": "21:15",
+        "origin": "Madrid Chamartín",
+        "destination": "Badajoz",
+        "direction": "extremadura",
+        "trainType": "Intercity",
+        "trainNumber": "192",
+        "stops": [
+          "Monfragüe",
+          "Cáceres",
+          "Mérida"
+        ],
+        "tripIds": [
+          "0019212026-12-22",
+          "0019222026-12-22",
+          "3749212026-12-21",
+          "3749222026-12-21"
         ]
       },
       {
