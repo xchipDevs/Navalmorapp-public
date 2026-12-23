@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T18:49:28.336889Z",
-  "expires_at": "2026-12-23T18:49:28.336889Z",
+  "generated_at": "2026-12-23T00:11:31.206182Z",
+  "expires_at": "2026-12-24T00:11:31.206182Z",
   "version": "1.1",
-  "source_hash": "3e28648fe91d645d2aa199f8911c0fe8f1a31c57f0ebfe9833392c381919af31",
+  "source_hash": "74fca617c2e57b6734443d7db9cfd7232b9c6bca5204f35dd7dd78bcebca5805",
   "movies": [
     {
       "title": "El mal padre",
@@ -19,9 +19,6 @@
       "duration": "120 min",
       "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
       "showtimes": {
-        "Martes 22 de diciembre de 2026": [
-          "19:30"
-        ],
         "Miércoles 23 de diciembre de 2026": [
           "21:45"
         ]
@@ -51,27 +48,6 @@
       }
     },
     {
-      "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-      "rawTitle": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
-      "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.7,
-      "releaseDate": "2026-11-18",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "duration": "159 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
-      "showtimes": {
-        "Martes 22 de diciembre de 2026": [
-          "21:30"
-        ]
-      }
-    },
-    {
       "title": "Vengadores: Doomsday",
       "rawTitle": "VENGADORES: DOOMSDAY",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
@@ -87,9 +63,6 @@
       "duration": "165 min",
       "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
       "showtimes": {
-        "Martes 22 de diciembre de 2026": [
-          "20:45"
-        ],
         "Miércoles 23 de diciembre de 2026": [
           "18:00",
           "20:45"
