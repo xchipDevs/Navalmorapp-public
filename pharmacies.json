@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-23T02:50:01.814281Z",
+    "updated_at": "2026-12-23T15:12:36.918066Z",
     "source_url": "https://farmacias.cofcaceres.es/buscar-farmacias-por-municipios",
     "pharmacies": [
         {
@@ -81,6 +81,11 @@
                 {
                     "startDate": "2026-12-23",
                     "endDate": "2026-12-30"
+                },
+                {
+                    "startDate": "2027-02-03",
+                    "endDate": "2027-02-10",
+                    "estimated": true
                 }
             ]
         },
