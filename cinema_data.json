@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T00:11:31.206182Z",
-  "expires_at": "2026-12-24T00:11:31.206182Z",
+  "generated_at": "2026-12-23T18:43:10.741997Z",
+  "expires_at": "2026-12-24T18:43:10.741997Z",
   "version": "1.1",
-  "source_hash": "74fca617c2e57b6734443d7db9cfd7232b9c6bca5204f35dd7dd78bcebca5805",
+  "source_hash": "e7f163fa750434920c29bc584c46150a4c8c8f604c0ea8db9b31105e02176f4c",
   "movies": [
     {
       "title": "El mal padre",
@@ -21,6 +21,18 @@
       "showtimes": {
         "Miércoles 23 de diciembre de 2026": [
           "21:45"
+        ],
+        "Sábado 26 de diciembre de 2026": [
+          "19:15"
+        ],
+        "Domingo 27 de diciembre de 2026": [
+          "21:45"
+        ],
+        "Lunes 28 de diciembre de 2026": [
+          "19:30"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "22:30"
         ]
       }
     },
@@ -42,7 +54,44 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
+        "Sábado 26 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Domingo 27 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Lunes 28 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "17:00"
+        ]
+      }
+    },
+    {
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.364,
+      "releaseDate": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "showtimes": {
         "Miércoles 23 de diciembre de 2026": [
+          "19:30"
+        ],
+        "Viernes 25 de diciembre de 2026": [
+          "18:30"
+        ],
+        "Domingo 27 de diciembre de 2026": [
+          "19:30"
+        ],
+        "Martes 29 de diciembre de 2026": [
           "17:30"
         ]
       }
@@ -64,27 +113,87 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
       "showtimes": {
         "Miércoles 23 de diciembre de 2026": [
-          "18:00",
           "20:45"
+        ],
+        "Viernes 25 de diciembre de 2026": [
+          "20:30"
+        ],
+        "Sábado 26 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Domingo 27 de diciembre de 2026": [
+          "21:15"
+        ],
+        "Lunes 28 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "21:15"
         ]
       }
     },
     {
-      "title": "Ruega por nosotras",
-      "rawTitle": "RUEGA POR NOSOTRAS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "rating": 7.364,
-      "releaseDate": "2026-11-06",
+      "title": "Jumanji: Mundo Abierto",
+      "rawTitle": "JUMANJI: MUNDO ABIERTO",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+      "rating": 7.735,
+      "releaseDate": "2026-12-23",
       "genres": [
-        "Drama"
+        "Aventura",
+        "Comedia",
+        "Fantasía",
+        "Acción"
       ],
-      "duration": "136 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "duration": "121 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
       "showtimes": {
-        "Miércoles 23 de diciembre de 2026": [
-          "19:30"
+        "Viernes 25 de diciembre de 2026": [
+          "18:00",
+          "21:00"
+        ],
+        "Sábado 26 de diciembre de 2026": [
+          "17:00",
+          "21:30"
+        ],
+        "Domingo 27 de diciembre de 2026": [
+          "17:00",
+          "19:00"
+        ],
+        "Lunes 28 de diciembre de 2026": [
+          "17:30",
+          "21:30"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "19:00"
+        ]
+      }
+    },
+    {
+      "title": "Los Juegos del Hambre: Amanecer en la Cosecha",
+      "rawTitle": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "rating": 7.6,
+      "releaseDate": "2026-11-18",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "duration": "159 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
+      "showtimes": {
+        "Sábado 26 de diciembre de 2026": [
+          "21:45"
+        ],
+        "Lunes 28 de diciembre de 2026": [
+          "21:45"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "20:00"
         ]
       }
     }
