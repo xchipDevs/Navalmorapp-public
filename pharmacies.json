@@ -62,6 +62,10 @@
             "notes": "Guardias de 22:00 a 9:30 h, el resto del horario lo cubre Asunción Jiménez Martín-Neble (C/ Carnaval, 5).",
             "schedule": [
                 {
+                    "startDate": "2026-12-16",
+                    "endDate": "2026-12-23"
+                },
+                {
                     "startDate": "2027-01-27",
                     "endDate": "2027-02-03",
                     "estimated": true
@@ -74,10 +78,6 @@
             "address": "C/ Castelar, s/n",
             "phone": "927 53 11 90",
             "schedule": [
-                {
-                    "startDate": "2026-12-16",
-                    "endDate": "2026-12-23"
-                },
                 {
                     "startDate": "2026-12-23",
                     "endDate": "2026-12-30"

@@ -121,9 +121,15 @@ def current_shift_range(now_madrid: Optional[datetime] = None) -> tuple[date, da
 
 
 def is_guard_time(now_madrid: Optional[datetime] = None) -> bool:
-    """True entre las 22:00 y las 9:30 (hora de Madrid), cuando solo atiende la farmacia de guardia."""
-    now_time = (now_madrid or _now_madrid()).time()
-    return now_time >= GUARD_START or now_time < GUARD_END
+    """
+    True entre las 22:00 y las 9:30 (hora de Madrid), cuando solo atiende la farmacia de guardia.
+    La madrugada del miércoles no cuenta: el COF ya muestra la farmacia entrante, pero nuestro turno
+    cambia a las 9:30, y se apuntaría a la semana que acaba. Lo confirma la consulta de esa noche.
+    """
+    now = now_madrid or _now_madrid()
+    if now.weekday() == 2 and now.time() < GUARD_END:
+        return False
+    return now.time() >= GUARD_START or now.time() < GUARD_END
 
 
 def find_active_duty_in_data(data: dict, now_madrid: Optional[datetime] = None) -> Optional[str]:
@@ -364,7 +370,7 @@ def main() -> None:
     if is_guard_time():
         cof_duty_id = fetch_cofcaceres_duty_pharmacy(session, current_data.get("pharmacies", []))
     else:
-        print("ℹ️ Fuera del horario de guardia (22:00-9:30) el COF no distingue la guardia; no se consulta.")
+        print("ℹ️ A esta hora el COF no permite saber la guardia del turno vigente; no se consulta.")
 
     updated_data = current_data
     if cof_duty_id:
