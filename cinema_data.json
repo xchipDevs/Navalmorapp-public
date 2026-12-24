@@ -1,67 +1,48 @@
 {
-  "generated_at": "2026-12-23T23:57:45.253120Z",
-  "expires_at": "2026-12-24T23:57:45.253120Z",
+  "generated_at": "2026-12-24T05:41:28.396741Z",
+  "expires_at": "2026-12-25T05:41:28.396741Z",
   "version": "1.1",
-  "source_hash": "8bf55d540321952ba2f1abcf133d7c10d72b999e0c66fc032074a1534a2b39be",
+  "source_hash": "14777932cf949cfed41ba4bf205501226db5df58efdcb8e5939033e9b81f69bd",
   "movies": [
     {
-      "title": "El mal padre",
-      "rawTitle": "EL MAL PADRE",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
-      "overview": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños.",
-      "rating": 8.0,
-      "releaseDate": "2026-11-20",
+      "title": "Jumanji: Mundo Abierto",
+      "rawTitle": "JUMANJI: MUNDO ABIERTO",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+      "rating": 7.735,
+      "releaseDate": "2026-12-23",
       "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "duration": "120 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
-      "showtimes": {
-        "Sábado 26 de diciembre de 2026": [
-          "19:15"
-        ],
-        "Domingo 27 de diciembre de 2026": [
-          "21:45"
-        ],
-        "Lunes 28 de diciembre de 2026": [
-          "19:30"
-        ],
-        "Martes 29 de diciembre de 2026": [
-          "22:30"
-        ]
-      }
-    },
-    {
-      "title": "HECHIZO: BIENVENIDOS A HEXE",
-      "rawTitle": "HECHIZO: BIENVENIDOS A HEXE",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "rating": 6.441,
-      "releaseDate": "2026-11-25",
-      "genres": [
-        "Animación",
         "Aventura",
+        "Comedia",
         "Fantasía",
-        "Familia",
-        "Comedia"
+        "Acción"
       ],
-      "duration": "103 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
+      "duration": "121 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
       "showtimes": {
+        "Viernes 25 de diciembre de 2026": [
+          "18:00",
+          "21:00"
+        ],
         "Sábado 26 de diciembre de 2026": [
-          "17:00"
+          "17:00",
+          "21:30"
         ],
         "Domingo 27 de diciembre de 2026": [
-          "17:00"
+          "17:00",
+          "19:00"
         ],
         "Lunes 28 de diciembre de 2026": [
-          "17:00"
+          "17:30",
+          "21:30"
         ],
         "Martes 29 de diciembre de 2026": [
-          "17:00"
+          "19:00"
+        ],
+        "Miércoles 30 de diciembre de 2026": [
+          "17:30",
+          "21:30"
         ]
       }
     },
@@ -120,44 +101,76 @@
         ],
         "Martes 29 de diciembre de 2026": [
           "21:15"
+        ],
+        "Miércoles 30 de diciembre de 2026": [
+          "18:50"
         ]
       }
     },
     {
-      "title": "Jumanji: Mundo Abierto",
-      "rawTitle": "JUMANJI: MUNDO ABIERTO",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "rating": 7.735,
-      "releaseDate": "2026-12-23",
+      "title": "El mal padre",
+      "rawTitle": "EL MAL PADRE",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
+      "overview": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños.",
+      "rating": 8.0,
+      "releaseDate": "2026-11-20",
       "genres": [
-        "Aventura",
         "Comedia",
-        "Fantasía",
-        "Acción"
+        "Drama"
       ],
-      "duration": "121 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
+      "duration": "120 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
       "showtimes": {
-        "Viernes 25 de diciembre de 2026": [
-          "18:00",
-          "21:00"
-        ],
         "Sábado 26 de diciembre de 2026": [
-          "17:00",
-          "21:30"
+          "19:15"
         ],
         "Domingo 27 de diciembre de 2026": [
-          "17:00",
-          "19:00"
+          "21:45"
         ],
         "Lunes 28 de diciembre de 2026": [
-          "17:30",
-          "21:30"
+          "19:30"
         ],
         "Martes 29 de diciembre de 2026": [
-          "19:00"
+          "22:30"
+        ],
+        "Miércoles 30 de diciembre de 2026": [
+          "19:45"
+        ]
+      }
+    },
+    {
+      "title": "HECHIZO: BIENVENIDOS A HEXE",
+      "rawTitle": "HECHIZO: BIENVENIDOS A HEXE",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "rating": 6.441,
+      "releaseDate": "2026-11-25",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía",
+        "Familia",
+        "Comedia"
+      ],
+      "duration": "103 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
+      "showtimes": {
+        "Sábado 26 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Domingo 27 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Lunes 28 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "17:00"
+        ],
+        "Miércoles 30 de diciembre de 2026": [
+          "17:00"
         ]
       }
     },
@@ -185,6 +198,9 @@
         ],
         "Martes 29 de diciembre de 2026": [
           "20:00"
+        ],
+        "Miércoles 30 de diciembre de 2026": [
+          "22:00"
         ]
       }
     }
