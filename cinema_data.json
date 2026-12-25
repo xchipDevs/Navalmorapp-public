@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T05:41:28.396741Z",
-  "expires_at": "2026-12-25T05:41:28.396741Z",
+  "generated_at": "2026-12-25T21:07:56.454157Z",
+  "expires_at": "2026-12-26T21:07:56.454157Z",
   "version": "1.1",
-  "source_hash": "14777932cf949cfed41ba4bf205501226db5df58efdcb8e5939033e9b81f69bd",
+  "source_hash": "bcda11ca5ef959054086afc1f81c9ab3e5ecf3a1b391c2353e58b5aa81ead399",
   "movies": [
     {
       "title": "Jumanji: Mundo Abierto",
@@ -21,10 +21,6 @@
       "duration": "121 min",
       "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
       "showtimes": {
-        "Viernes 25 de diciembre de 2026": [
-          "18:00",
-          "21:00"
-        ],
         "Sábado 26 de diciembre de 2026": [
           "17:00",
           "21:30"
@@ -60,9 +56,6 @@
       "duration": "136 min",
       "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
       "showtimes": {
-        "Viernes 25 de diciembre de 2026": [
-          "18:30"
-        ],
         "Domingo 27 de diciembre de 2026": [
           "19:30"
         ],
@@ -87,9 +80,6 @@
       "duration": "165 min",
       "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
       "showtimes": {
-        "Viernes 25 de diciembre de 2026": [
-          "20:30"
-        ],
         "Sábado 26 de diciembre de 2026": [
           "19:00"
         ],
