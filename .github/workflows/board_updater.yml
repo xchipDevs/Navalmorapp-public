@@ -1,9 +1,11 @@
 name: Update Ayuntamiento Board
 
 on:
-  # Desactivado el schedule: aytonavalmoral.sedelectronica.es bloquea IPs cloud de EE. UU.
-  # La app Flutter consulta directamente https://aytonavalmoral.sedelectronica.es/board/ desde IP española
-  # y usa board_data.json únicamente como respaldo offline/extranjero.
+  # aytonavalmoral.sedelectronica.es bloquea las IP de GitHub: se lee a través de la versión web (VPS).
+  # La app consulta la Sede directamente y usa board_data.json solo como respaldo.
+  schedule:
+    # 4 veces al día (HTML, 0 tokens IA)
+    - cron: '50 7,10,13,18 * * *'
   workflow_dispatch:
 
 permissions:

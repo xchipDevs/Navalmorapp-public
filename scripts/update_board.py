@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Ayuntamiento de Navalmoral - Tablón de Anuncios Updater
-Scrapes https://aytonavalmoral.sedelectronica.es/board/ (pure HTML, 0 AI tokens),
+Scrapes https://aytonavalmoral.sedelectronica.es/board/ (pure HTML, 0 AI tokens)
+through our own web server, because the Sede blocks GitHub IPs,
 merges with previous items to keep up to 40 recent announcements, and writes
 board_data.json only when content changes.
 """
@@ -27,6 +28,8 @@ except AttributeError:
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOARD_URL = "https://aytonavalmoral.sedelectronica.es/board/"
+# La Sede bloquea las IP de GitHub. La versión web (VPS) sí llega y devuelve el mismo HTML.
+FETCH_URL = "https://navalmorapp.1equis2.app/api/tablon"
 OUTPUT_FILE = os.path.join(BASE_DIR, "board_data.json")
 MAX_ITEMS = 40
 
@@ -75,7 +78,7 @@ def _extract_id(href: str, title: str, date_iso: str) -> str:
 
 def scrape_board(session: requests.Session) -> list[dict]:
     print("🏛️ Consultando Tablón de Anuncios del Ayuntamiento...")
-    res = session.get(BOARD_URL, timeout=20)
+    res = session.get(FETCH_URL, timeout=30)
     res.raise_for_status()
 
     soup = BeautifulSoup(res.text, "html.parser")
