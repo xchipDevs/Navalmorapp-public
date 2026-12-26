@@ -1,8 +1,88 @@
 {
-  "updated_at": "2026-12-19T14:32:20.092466Z",
+  "updated_at": "2026-12-26T17:53:06.361911Z",
   "source_url": "https://aytonavalmoral.sedelectronica.es/board/",
-  "source_hash": "d26297fbd39296e7b832e94d7564052e9f2ef067e89599c03cf0e5d7c0623aae",
+  "source_hash": "31192f5a4427958da6d69637416f5f8aaab9c8f7b8dd4df7d2637b755b5a6080",
   "announcements": [
+    {
+      "id": "aa5ac101-dd48-40db-a651-d397bfdef318",
+      "title": "Plan de Emergencia ante situaciones de Sequía en el municipio de Navalmoral de la Mata.v2_firmado",
+      "category": "Anuncios",
+      "procedure": "Disposiciones Normativas",
+      "expediente": "7013/2026",
+      "description": "Plan de Emergencia ante situaciones de Sequía en el municipio de Navalmoral de la Mata.",
+      "publishedDate": "2026-12-23",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/aa5ac101-dd48-40db-a651-d397bfdef318"
+    },
+    {
+      "id": "c8d1267a-da91-4b36-be3c-2dc3618288ae",
+      "title": "PLANTILLA_TEST_2_signed",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "1468/2026",
+      "description": "Acta primer ejercicio de la oposición para la provisión de una Plaza de Arquitecto/a Técnico",
+      "publishedDate": "2026-12-23",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/c8d1267a-da91-4b36-be3c-2dc3618288ae"
+    },
+    {
+      "id": "55bc576b-c3c1-4988-89cd-363e2796a5d1",
+      "title": "PLANTILLA_TEST_1_signed",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "1468/2026",
+      "description": "Acta primer ejercicio de la oposición para la provisión de una Plaza de Arquitecto/a Técnico",
+      "publishedDate": "2026-12-23",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/55bc576b-c3c1-4988-89cd-363e2796a5d1"
+    },
+    {
+      "id": "75db97f0-c50a-4820-9c36-85487c69f894",
+      "title": "Listado_2_Arquitectoa_Tecnicoa_Navalmoral_signed",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "1468/2026",
+      "description": "Listado de puntuaciones del primer ejercicio para la provisión de una Plaza de Arquitecto/a Técnico, tras resolución de la alegaciones",
+      "publishedDate": "2026-12-23",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/75db97f0-c50a-4820-9c36-85487c69f894"
+    },
+    {
+      "id": "6b004db3-5ee9-487c-b876-36c2ed1d3987",
+      "title": "Listado_1_Arquitectoa_Tecnicoa_Navalmoral_signed",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "1468/2026",
+      "description": "Listado provisional puntuaciones primer ejercicio de la oposición para la provisión de una Plaza de Arquitecto/a Técnico",
+      "publishedDate": "2026-12-23",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/6b004db3-5ee9-487c-b876-36c2ed1d3987"
+    },
+    {
+      "id": "8b79553d-5879-4936-9d72-3e09dece9255",
+      "title": "Certificado acuerdo Pleno 21-12-2026. Aprobación Plan de Emergencia ante situaciones de Sequía",
+      "category": "Anuncios",
+      "procedure": "Disposiciones Normativas",
+      "expediente": "7013/2026",
+      "description": "",
+      "publishedDate": "2026-12-23",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/8b79553d-5879-4936-9d72-3e09dece9255"
+    },
+    {
+      "id": "6e62920a-1b8a-4251-8940-be7e78e0a928",
+      "title": "Acta_2_revision_preguntas_Arquitectoa_Tecnicoa_Navalmoral_signed",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "1468/2026",
+      "description": "Acta resolución alegaciones primer ejercicio para la provisión de una Plaza de Arquitecto /a Técnico",
+      "publishedDate": "2026-12-23",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/6e62920a-1b8a-4251-8940-be7e78e0a928"
+    },
+    {
+      "id": "f69f0d00-93b2-4d69-b767-1a1e9482fa24",
+      "title": "Acta_1_primer_ejercicio_Arquitectoa_Tecnicoa_Navalmoral_signed",
+      "category": "Empleo Público",
+      "procedure": "Selecciones de Personal y Provisiones de Puestos",
+      "expediente": "1468/2026",
+      "description": "Acta primer ejercicio de la oposición para la provisión de una Plaza de Arquitecto/a Técnico",
+      "publishedDate": "2026-12-23",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/f69f0d00-93b2-4d69-b767-1a1e9482fa24"
+    },
     {
       "id": "fadce7bb-4593-4b27-9636-da7435ca7968",
       "title": "Listado provisional sustitución PCEME26 NAVALMORAL SOCORRISTA",
