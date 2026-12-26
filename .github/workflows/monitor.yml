@@ -1,0 +1,27 @@
+name: Check Sources
+
+on:
+  schedule:
+    # Una vez al día. Si algo ha dejado de actualizarse, la ejecución falla y GitHub avisa por correo.
+    - cron: '20 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check data and web version
+        run: python3 scripts/check_sources.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
