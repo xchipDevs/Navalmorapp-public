@@ -1,102 +1,9 @@
 {
-  "generated_at": "2026-12-25T21:07:56.454157Z",
-  "expires_at": "2026-12-26T21:07:56.454157Z",
+  "generated_at": "2026-12-26T18:27:47.430648Z",
+  "expires_at": "2026-12-27T18:27:47.430648Z",
   "version": "1.1",
-  "source_hash": "bcda11ca5ef959054086afc1f81c9ab3e5ecf3a1b391c2353e58b5aa81ead399",
+  "source_hash": "64bbc1e75a8e53f129fa020bab3e776d2a1bfe002ba63b0bf7737005b70e79f5",
   "movies": [
-    {
-      "title": "Jumanji: Mundo Abierto",
-      "rawTitle": "JUMANJI: MUNDO ABIERTO",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "rating": 7.735,
-      "releaseDate": "2026-12-23",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía",
-        "Acción"
-      ],
-      "duration": "121 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
-      "showtimes": {
-        "Sábado 26 de diciembre de 2026": [
-          "17:00",
-          "21:30"
-        ],
-        "Domingo 27 de diciembre de 2026": [
-          "17:00",
-          "19:00"
-        ],
-        "Lunes 28 de diciembre de 2026": [
-          "17:30",
-          "21:30"
-        ],
-        "Martes 29 de diciembre de 2026": [
-          "19:00"
-        ],
-        "Miércoles 30 de diciembre de 2026": [
-          "17:30",
-          "21:30"
-        ]
-      }
-    },
-    {
-      "title": "Ruega por nosotras",
-      "rawTitle": "RUEGA POR NOSOTRAS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "rating": 7.364,
-      "releaseDate": "2026-11-06",
-      "genres": [
-        "Drama"
-      ],
-      "duration": "136 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
-      "showtimes": {
-        "Domingo 27 de diciembre de 2026": [
-          "19:30"
-        ],
-        "Martes 29 de diciembre de 2026": [
-          "17:30"
-        ]
-      }
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "rawTitle": "VENGADORES: DOOMSDAY",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "rating": 6.973,
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "duration": "165 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
-      "showtimes": {
-        "Sábado 26 de diciembre de 2026": [
-          "19:00"
-        ],
-        "Domingo 27 de diciembre de 2026": [
-          "21:15"
-        ],
-        "Lunes 28 de diciembre de 2026": [
-          "19:00"
-        ],
-        "Martes 29 de diciembre de 2026": [
-          "21:15"
-        ],
-        "Miércoles 30 de diciembre de 2026": [
-          "18:50"
-        ]
-      }
-    },
     {
       "title": "El mal padre",
       "rawTitle": "EL MAL PADRE",
@@ -147,9 +54,6 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Sábado 26 de diciembre de 2026": [
-          "17:00"
-        ],
         "Domingo 27 de diciembre de 2026": [
           "17:00"
         ],
@@ -161,6 +65,43 @@
         ],
         "Miércoles 30 de diciembre de 2026": [
           "17:00"
+        ]
+      }
+    },
+    {
+      "title": "Jumanji: Mundo Abierto",
+      "rawTitle": "JUMANJI: MUNDO ABIERTO",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+      "rating": 7.735,
+      "releaseDate": "2026-12-23",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Fantasía",
+        "Acción"
+      ],
+      "duration": "121 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
+      "showtimes": {
+        "Sábado 26 de diciembre de 2026": [
+          "21:30"
+        ],
+        "Domingo 27 de diciembre de 2026": [
+          "17:00",
+          "19:00"
+        ],
+        "Lunes 28 de diciembre de 2026": [
+          "17:30",
+          "21:30"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Miércoles 30 de diciembre de 2026": [
+          "17:30",
+          "21:30"
         ]
       }
     },
@@ -191,6 +132,58 @@
         ],
         "Miércoles 30 de diciembre de 2026": [
           "22:00"
+        ]
+      }
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "rawTitle": "VENGADORES: DOOMSDAY",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "rating": 6.973,
+      "releaseDate": "2026-12-16",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "duration": "165 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
+      "showtimes": {
+        "Domingo 27 de diciembre de 2026": [
+          "21:15"
+        ],
+        "Lunes 28 de diciembre de 2026": [
+          "19:00"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "21:15"
+        ],
+        "Miércoles 30 de diciembre de 2026": [
+          "18:50"
+        ]
+      }
+    },
+    {
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.364,
+      "releaseDate": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "showtimes": {
+        "Domingo 27 de diciembre de 2026": [
+          "19:30"
+        ],
+        "Martes 29 de diciembre de 2026": [
+          "17:30"
         ]
       }
     }
