@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T04:58:17.217642Z",
-  "expires_at": "2026-12-29T04:58:17.217642Z",
+  "generated_at": "2026-12-28T18:38:26.024677Z",
+  "expires_at": "2026-12-29T18:38:26.024677Z",
   "version": "1.1",
-  "source_hash": "c539577d0b15cbaf70c5a9b7407502bf87a8a118b8d316bf2254d32563e1d712",
+  "source_hash": "e180a381b66689703bd3d43e7e367d0516b802ef396a082687df292d54934c54",
   "movies": [
     {
       "title": "El mal padre",
@@ -48,9 +48,6 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Lunes 28 de diciembre de 2026": [
-          "17:00"
-        ],
         "Martes 29 de diciembre de 2026": [
           "17:00"
         ],
@@ -77,7 +74,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
       "showtimes": {
         "Lunes 28 de diciembre de 2026": [
-          "17:30",
           "21:30"
         ],
         "Martes 29 de diciembre de 2026": [
@@ -86,52 +82,6 @@
         "Miércoles 30 de diciembre de 2026": [
           "17:30",
           "21:30"
-        ]
-      }
-    },
-    {
-      "title": "Ruega por nosotras",
-      "rawTitle": "RUEGA POR NOSOTRAS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "rating": 7.364,
-      "releaseDate": "2026-11-06",
-      "genres": [
-        "Drama"
-      ],
-      "duration": "136 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
-      "showtimes": {
-        "Martes 29 de diciembre de 2026": [
-          "17:30"
-        ]
-      }
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "rawTitle": "VENGADORES: DOOMSDAY",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "rating": 6.973,
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "duration": "165 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
-      "showtimes": {
-        "Lunes 28 de diciembre de 2026": [
-          "19:00"
-        ],
-        "Martes 29 de diciembre de 2026": [
-          "21:15"
-        ],
-        "Miércoles 30 de diciembre de 2026": [
-          "18:50"
         ]
       }
     },
@@ -159,6 +109,49 @@
         ],
         "Miércoles 30 de diciembre de 2026": [
           "22:00"
+        ]
+      }
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "rawTitle": "VENGADORES: DOOMSDAY",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "rating": 6.973,
+      "releaseDate": "2026-12-16",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "duration": "165 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
+      "showtimes": {
+        "Martes 29 de diciembre de 2026": [
+          "21:15"
+        ],
+        "Miércoles 30 de diciembre de 2026": [
+          "18:50"
+        ]
+      }
+    },
+    {
+      "title": "Ruega por nosotras",
+      "rawTitle": "RUEGA POR NOSOTRAS",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "rating": 7.364,
+      "releaseDate": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "duration": "136 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
+      "showtimes": {
+        "Martes 29 de diciembre de 2026": [
+          "17:30"
         ]
       }
     }
