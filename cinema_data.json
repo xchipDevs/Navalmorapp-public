@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T20:24:27.952778Z",
-  "expires_at": "2026-12-28T20:24:27.952778Z",
+  "generated_at": "2026-12-28T04:58:17.217642Z",
+  "expires_at": "2026-12-29T04:58:17.217642Z",
   "version": "1.1",
-  "source_hash": "e5829f2d578703530270a6c43d5d01e358b1aed50f7e4b1914f42d39a34db3c2",
+  "source_hash": "c539577d0b15cbaf70c5a9b7407502bf87a8a118b8d316bf2254d32563e1d712",
   "movies": [
     {
       "title": "El mal padre",
@@ -19,9 +19,6 @@
       "duration": "120 min",
       "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
       "showtimes": {
-        "Domingo 27 de diciembre de 2026": [
-          "21:45"
-        ],
         "Lunes 28 de diciembre de 2026": [
           "19:30"
         ],
@@ -127,9 +124,6 @@
       "duration": "165 min",
       "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
       "showtimes": {
-        "Domingo 27 de diciembre de 2026": [
-          "21:15"
-        ],
         "Lunes 28 de diciembre de 2026": [
           "19:00"
         ],
