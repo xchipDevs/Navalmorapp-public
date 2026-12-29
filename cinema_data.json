@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T02:46:43.231610Z",
-  "expires_at": "2026-12-30T02:46:43.231610Z",
+  "generated_at": "2026-12-29T22:01:46.501145Z",
+  "expires_at": "2026-12-30T22:01:46.501145Z",
   "version": "1.1",
-  "source_hash": "ded5aeea6b49f6590bc7f27f8c098787e5984a7be82f780915c91e1110642bb3",
+  "source_hash": "896f85516569ed906709583133d3f17cf20bb42ae81e69de54621f29888a8e84",
   "movies": [
     {
       "title": "El mal padre",
@@ -19,9 +19,6 @@
       "duration": "120 min",
       "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
       "showtimes": {
-        "Martes 29 de diciembre de 2026": [
-          "22:30"
-        ],
         "Miércoles 30 de diciembre de 2026": [
           "19:45"
         ]
@@ -45,9 +42,6 @@
       "duration": "103 min",
       "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
       "showtimes": {
-        "Martes 29 de diciembre de 2026": [
-          "17:00"
-        ],
         "Miércoles 30 de diciembre de 2026": [
           "17:00"
         ]
@@ -70,9 +64,6 @@
       "duration": "121 min",
       "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
       "showtimes": {
-        "Martes 29 de diciembre de 2026": [
-          "19:00"
-        ],
         "Miércoles 30 de diciembre de 2026": [
           "17:30",
           "21:30"
@@ -95,9 +86,6 @@
       "duration": "159 min",
       "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
       "showtimes": {
-        "Martes 29 de diciembre de 2026": [
-          "20:00"
-        ],
         "Miércoles 30 de diciembre de 2026": [
           "22:00"
         ]
@@ -119,30 +107,8 @@
       "duration": "165 min",
       "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
       "showtimes": {
-        "Martes 29 de diciembre de 2026": [
-          "21:15"
-        ],
         "Miércoles 30 de diciembre de 2026": [
           "18:50"
-        ]
-      }
-    },
-    {
-      "title": "Ruega por nosotras",
-      "rawTitle": "RUEGA POR NOSOTRAS",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
-      "overview": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "rating": 7.364,
-      "releaseDate": "2026-11-06",
-      "genres": [
-        "Drama"
-      ],
-      "duration": "136 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=JYAoX8VqKw0",
-      "showtimes": {
-        "Martes 29 de diciembre de 2026": [
-          "17:30"
         ]
       }
     }
