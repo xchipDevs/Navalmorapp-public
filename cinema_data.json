@@ -1,52 +1,9 @@
 {
-  "generated_at": "2026-12-30T15:48:05.144771Z",
-  "expires_at": "2026-12-31T15:48:05.144771Z",
+  "generated_at": "2026-12-30T21:49:44.072214Z",
+  "expires_at": "2026-12-31T21:49:44.072214Z",
   "version": "1.1",
-  "source_hash": "8b3618f418003de08891eee6b460ea618ce0bdc16a9c3811e7ac7a37c719187c",
+  "source_hash": "adb9cf0f512d0ef4a98fad6958c73b49fb2b25edbc999359bc58e9af8b979910",
   "movies": [
-    {
-      "title": "El mal padre",
-      "rawTitle": "EL MAL PADRE",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
-      "overview": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños.",
-      "rating": 8.0,
-      "releaseDate": "2026-11-20",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "duration": "120 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=3-AgW_RineQ",
-      "showtimes": {
-        "Miércoles 30 de diciembre de 2026": [
-          "19:45"
-        ]
-      }
-    },
-    {
-      "title": "HECHIZO: BIENVENIDOS A HEXE",
-      "rawTitle": "HECHIZO: BIENVENIDOS A HEXE",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "rating": 6.441,
-      "releaseDate": "2026-11-25",
-      "genres": [
-        "Animación",
-        "Aventura",
-        "Fantasía",
-        "Familia",
-        "Comedia"
-      ],
-      "duration": "103 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
-      "showtimes": {
-        "Miércoles 30 de diciembre de 2026": [
-          "17:00"
-        ]
-      }
-    },
     {
       "title": "Jumanji: Mundo Abierto",
       "rawTitle": "JUMANJI: MUNDO ABIERTO",
@@ -64,10 +21,6 @@
       "duration": "121 min",
       "trailerUrl": "https://www.youtube.com/watch?v=5cbwuO5ZM_w",
       "showtimes": {
-        "Miércoles 30 de diciembre de 2026": [
-          "17:30",
-          "21:30"
-        ],
         "Viernes 1 de enero de 2027": [
           "21:30"
         ],
@@ -82,27 +35,6 @@
         ],
         "Martes 5 de enero de 2027": [
           "20:00"
-        ]
-      }
-    },
-    {
-      "title": "Los Juegos del Hambre: Amanecer en la Cosecha",
-      "rawTitle": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.6,
-      "releaseDate": "2026-11-18",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "duration": "159 min",
-      "trailerUrl": "https://www.youtube.com/watch?v=71wxo7pAKVE",
-      "showtimes": {
-        "Miércoles 30 de diciembre de 2026": [
-          "22:00"
         ]
       }
     },
@@ -122,9 +54,6 @@
       "duration": "165 min",
       "trailerUrl": "https://www.youtube.com/watch?v=Za9hdie_SPg",
       "showtimes": {
-        "Miércoles 30 de diciembre de 2026": [
-          "18:50"
-        ],
         "Viernes 1 de enero de 2027": [
           "19:00"
         ],
