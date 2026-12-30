@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T22:01:46.501145Z",
-  "expires_at": "2026-12-30T22:01:46.501145Z",
+  "generated_at": "2026-12-30T15:48:05.144771Z",
+  "expires_at": "2026-12-31T15:48:05.144771Z",
   "version": "1.1",
-  "source_hash": "896f85516569ed906709583133d3f17cf20bb42ae81e69de54621f29888a8e84",
+  "source_hash": "8b3618f418003de08891eee6b460ea618ce0bdc16a9c3811e7ac7a37c719187c",
   "movies": [
     {
       "title": "El mal padre",
@@ -67,6 +67,21 @@
         "Miércoles 30 de diciembre de 2026": [
           "17:30",
           "21:30"
+        ],
+        "Viernes 1 de enero de 2027": [
+          "21:30"
+        ],
+        "Sábado 2 de enero de 2027": [
+          "19:30"
+        ],
+        "Domingo 3 de enero de 2027": [
+          "21:30"
+        ],
+        "Lunes 4 de enero de 2027": [
+          "19:00"
+        ],
+        "Martes 5 de enero de 2027": [
+          "20:00"
         ]
       }
     },
@@ -109,6 +124,87 @@
       "showtimes": {
         "Miércoles 30 de diciembre de 2026": [
           "18:50"
+        ],
+        "Viernes 1 de enero de 2027": [
+          "19:00"
+        ],
+        "Sábado 2 de enero de 2027": [
+          "21:30"
+        ],
+        "Domingo 3 de enero de 2027": [
+          "19:00"
+        ],
+        "Lunes 4 de enero de 2027": [
+          "21:00"
+        ]
+      }
+    },
+    {
+      "title": "Angry Birds 3: La película",
+      "rawTitle": "ANGRY BIRDS 3: LA PELÍCULA",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+      "rating": 6.853,
+      "releaseDate": "2026-12-23",
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Ciencia ficción"
+      ],
+      "duration": "96 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=-EFxXA0mPII",
+      "showtimes": {
+        "Viernes 1 de enero de 2027": [
+          "17:00"
+        ],
+        "Sábado 2 de enero de 2027": [
+          "17:00",
+          "19:30"
+        ],
+        "Domingo 3 de enero de 2027": [
+          "17:00",
+          "18:30"
+        ],
+        "Lunes 4 de enero de 2027": [
+          "17:00"
+        ]
+      }
+    },
+    {
+      "title": "Dune Parte Tres",
+      "rawTitle": "DUNE PARTE TRES",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "rating": 7.408,
+      "releaseDate": "2026-12-15",
+      "genres": [
+        "Ciencia ficción",
+        "Drama",
+        "Acción"
+      ],
+      "duration": "150 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=qdfXYN5kMBY",
+      "showtimes": {
+        "Viernes 1 de enero de 2027": [
+          "19:15",
+          "22:00"
+        ],
+        "Sábado 2 de enero de 2027": [
+          "21:30"
+        ],
+        "Domingo 3 de enero de 2027": [
+          "20:30"
+        ],
+        "Lunes 4 de enero de 2027": [
+          "18:00",
+          "20:45"
+        ],
+        "Martes 5 de enero de 2027": [
+          "20:00"
         ]
       }
     }
