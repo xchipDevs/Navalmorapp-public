@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T05:13:35.986045Z",
-  "expires_at": "2027-01-01T05:13:35.986045Z",
+  "generated_at": "2027-01-01T16:24:08.331200Z",
+  "expires_at": "2027-01-02T16:24:08.331200Z",
   "version": "1.1",
-  "source_hash": "da78d4168ef6d22956ab29aec7e961bc03b775a539c3f37aa0d86c388d6db5fa",
+  "source_hash": "c066f10a4d2868a0da9623dc667a24ed39f068a317afc6228fdefb9c9a5e83f9",
   "movies": [
     {
       "title": "Angry Birds 3: La película",
@@ -22,9 +22,6 @@
       "duration": "96 min",
       "trailerUrl": "https://www.youtube.com/watch?v=-EFxXA0mPII",
       "showtimes": {
-        "Viernes 1 de enero de 2027": [
-          "17:00"
-        ],
         "Sábado 2 de enero de 2027": [
           "17:00",
           "19:30"
