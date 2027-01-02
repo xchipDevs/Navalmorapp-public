@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T17:53:06.361911Z",
+  "updated_at": "2027-01-02T00:15:22.447749Z",
   "source_url": "https://aytonavalmoral.sedelectronica.es/board/",
-  "source_hash": "31192f5a4427958da6d69637416f5f8aaab9c8f7b8dd4df7d2637b755b5a6080",
+  "source_hash": "2c5887b588af6281f85e56850e1e7724fb8f6342a25a7f743777057722d24500",
   "announcements": [
     {
       "id": "aa5ac101-dd48-40db-a651-d397bfdef318",
@@ -292,6 +292,16 @@
       "description": "Publicación en BOP Constitución Bolsa del puesto de Técnico/a de Recursos Humanos",
       "publishedDate": "2026-11-20",
       "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/a3853248-af15-42e9-942c-978d0c9e3145"
+    },
+    {
+      "id": "de5f2adf-1c1f-4407-884c-96f78a1a5e99",
+      "title": "BOP-2026-5427",
+      "category": "Ayudas y Subvenciones",
+      "procedure": "Concesión de Subvenciones",
+      "expediente": "6275/2026",
+      "description": "Publicación en el BOP del Extracto de la convocatoria de subvenciones a las peñas que participen en el Carnaval del Campo Arañuelo 2027",
+      "publishedDate": "2026-11-19",
+      "documentUrl": "https://aytonavalmoral.sedelectronica.es/preview-document/de5f2adf-1c1f-4407-884c-96f78a1a5e99"
     },
     {
       "id": "4eb7142d-2dae-436d-bbb1-035f4fd78bba",
